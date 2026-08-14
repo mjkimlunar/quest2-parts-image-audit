@@ -24,9 +24,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-QUEUE = ROOT / "out" / "photo_queue.csv"
-MANIFEST = ROOT / "data" / "sample_manifest.csv"
-LABELS = ROOT / "data" / "labels_ground_truth.csv"
+
+from common import LABELS_CSV as LABELS, MANIFEST_CSV as MANIFEST, OUT_DIR  # noqa: E402
+
+QUEUE = OUT_DIR / "photo_queue.csv"
 
 # 05 스크립트가 층화표본에서 낸 추정 (추정치, 95% 반폭)
 SAMPLE_ESTIMATE = {

@@ -87,6 +87,59 @@ Python 3.13 / Windows 11에서 확인했습니다. **GPU는 필요 없습니다*
 이 CSV는 **저장소에 포함하지 않습니다.** 상품코드·판매가·재고수량이 들어 있는 사업 자료입니다.
 필요한 열은 `판매자상품코드`, `상품명`, `대표이미지 URL`, `상품번호(스마트스토어)` 넷뿐입니다.
 
+---
+
+## 자료 없이 바로 돌려보기 (데모)
+
+원본 CSV가 없어도 파이프라인 전체를 확인할 수 있도록 **가짜 자료를 만드는 스크립트**를
+넣었습니다. 실제 자료와 같은 구조를 갖는 상품 목록과 이미지를 만듭니다.
+
+```bash
+python src/00_make_demo_data.py --products 600
+```
+
+만들어지는 이미지는 실제 자료의 네 종류를 그대로 흉내 냅니다.
+**이 PoC가 걸려 넘어졌던 자리까지 재현합니다.**
+
+- 카테고리공용 그림 5장 중 **2장에는 "대표이미지" 안내 문구가 없습니다**
+  → C1(OCR 단독)이 못 맞히고 C3(OCR+URL공유)가 맞히는 자리
+- 실물사진에는 **포장 라벨에 품번이 인쇄돼 있습니다**
+  → "부품번호가 보이면 생성카드"라는 보조 근거가 오작동하는 자리
+
+정답은 `data/demo/demo_truth.csv`에 따로 나옵니다. 가짜 자료라도
+**정답을 모델보다 먼저 정해 두는 순서**는 지킵니다.
+
+### 실제 결과를 덮어쓰지 않게 폴더를 가릅니다
+
+데모는 환경변수로 작업 폴더를 바꿔서 돌립니다. **이 설정 없이 데모를 돌리면
+`data/sample_manifest.csv`와 `labels_ground_truth.csv`가 가짜 자료로 덮어써집니다.**
+
+Windows PowerShell:
+```bash
+$env:PARTS_AUDIT_DATA="data/demo_run"; $env:PARTS_AUDIT_OUT="out/demo_run"
+```
+
+macOS / Linux:
+```bash
+export PARTS_AUDIT_DATA=data/demo_run PARTS_AUDIT_OUT=out/demo_run
+```
+
+그다음 두 단계만 인자가 다르고, 나머지는 아래 실행 순서와 같습니다.
+
+```bash
+python src/01_sample_and_download.py --csv "data/demo/스마트스토어상품_demo.csv" --per-stratum 40
+```
+
+```bash
+python src/03_write_labels.py --truth data/demo/demo_truth.csv
+```
+
+`--truth`를 주면 03이 색인 목록 대신 그 파일에서 라벨을 읽습니다.
+실제 자료의 라벨은 컨택트시트를 눈으로 보고 정한 것이고, 이 경로가 그것을 대신하지 않습니다.
+
+> 한글 글꼴(맑은 고딕, 나눔고딕 등)이 없으면 `개인결제`와 `대표이미지` 문구가
+> 영문으로 그려지고, OCR 결과가 실제와 달라집니다. 스크립트가 경고를 냅니다.
+
 ### 순서대로 실행
 
 ```bash

@@ -24,8 +24,8 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IMG_DIR = ROOT / "data" / "sample_images"
-LABELS = ROOT / "data" / "labels_ground_truth.csv"
+
+from common import IMG_DIR, LABELS_CSV as LABELS, OUT_DIR  # noqa: E402
 
 LABEL_KO = {
     "card_generated": "생성카드",
@@ -61,7 +61,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--pred", type=Path, default=None,
                     help="예측 결과 CSV (idx, pred 열 필요)")
-    ap.add_argument("--out", type=Path, default=ROOT / "out" / "label_viewer.html")
+    ap.add_argument("--out", type=Path, default=OUT_DIR / "label_viewer.html")
     ap.add_argument("--embed", action="store_true",
                     help="이미지를 HTML 안에 base64로 심는다 (파일 하나로 전달할 때만)")
     args = ap.parse_args()

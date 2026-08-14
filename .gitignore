@@ -19,6 +19,12 @@ out/ocr_overlay/
 out/contact_sheets/
 data/full_images/
 
+# 데모 자료는 전부 만들어지는 것이다. src/00_make_demo_data.py 를 돌리면 다시 생긴다.
+# 씨앗이 고정돼 있어 같은 자료가 나온다.
+data/demo/
+data/demo_run/
+out/demo_run/
+
 # docs/images/ 는 저장소에 넣는다 (시연 자료 4장, 약 1.3MB).
 # 위 규칙이 docs/ 를 건드리지 않으므로 따로 풀어 줄 것은 없다.
 

@@ -31,8 +31,8 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST = ROOT / "data" / "sample_manifest.csv"
-OUT = ROOT / "data" / "labels_ground_truth.csv"
+
+from common import LABELS_CSV as OUT, MANIFEST_CSV as MANIFEST  # noqa: E402
 
 
 def rng(a: int, b: int) -> list[int]:
@@ -83,17 +83,38 @@ NEEDS_PHOTO = {
 
 
 def main() -> int:
+    import argparse
+
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--truth", type=Path, default=None,
+                    help="데모 자료용. src/00 이 만든 demo_truth.csv 를 주면 "
+                         "아래 색인 목록 대신 그 파일에서 라벨을 읽는다")
+    args = ap.parse_args()
+
     with open(MANIFEST, encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
 
-    idx_to_label: dict[int, str] = {}
-    for label, idxs in LABELS.items():
-        for i in idxs:
-            if i in idx_to_label:
-                raise SystemExit(f"[중단] #{i} 가 {idx_to_label[i]} 와 {label} 에 중복 지정됨")
-            if not 0 <= i < len(rows):
-                raise SystemExit(f"[중단] #{i} 는 표본 범위(0~{len(rows)-1}) 밖")
-            idx_to_label[i] = label
+    if args.truth:
+        # 데모 자료는 만들 때 종류를 이미 알고 있으므로 색인을 손으로 적을 필요가 없다.
+        # 실제 자료의 라벨(아래 색인 목록)은 컨택트시트를 눈으로 보고 정한 것이고,
+        # 이 경로는 그것을 대신하지 않는다.
+        with open(args.truth, encoding="utf-8-sig", newline="") as f:
+            by_code = {t["판매자상품코드"]: t["label_true"] for t in csv.DictReader(f)}
+        missing = [r for r in rows if r["판매자상품코드"] not in by_code]
+        if missing:
+            raise SystemExit(f"[중단] 정답 파일에 없는 상품코드 {len(missing)}건 "
+                             f"(예: {missing[0]['판매자상품코드']})")
+        idx_to_label = {i: by_code[r["판매자상품코드"]] for i, r in enumerate(rows)}
+        print(f"정답을 {args.truth.name} 에서 읽음 (데모 자료)")
+    else:
+        idx_to_label = {}
+        for label, idxs in LABELS.items():
+            for i in idxs:
+                if i in idx_to_label:
+                    raise SystemExit(f"[중단] #{i} 가 {idx_to_label[i]} 와 {label} 에 중복 지정됨")
+                if not 0 <= i < len(rows):
+                    raise SystemExit(f"[중단] #{i} 는 표본 범위(0~{len(rows)-1}) 밖")
+                idx_to_label[i] = label
 
     for i, r in enumerate(rows):
         label = idx_to_label.get(i, "real_photo")

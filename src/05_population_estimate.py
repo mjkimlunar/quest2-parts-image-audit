@@ -18,8 +18,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LABELS = ROOT / "data" / "labels_ground_truth.csv"
-OUT = ROOT / "out" / "population_estimate.csv"
+
+from common import LABELS_CSV as LABELS, OUT_DIR  # noqa: E402
+
+OUT = OUT_DIR / "population_estimate.csv"
 
 # 01 스크립트가 출력한 전체 층 크기
 STRATUM_N = {"S1_codename": 3038, "S2_shared": 403, "S3_unique": 545}

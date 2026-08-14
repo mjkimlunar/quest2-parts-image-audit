@@ -19,9 +19,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-IMG_DIR = ROOT / "data" / "sample_images"
-MANIFEST = ROOT / "data" / "sample_manifest.csv"
-OUT_DIR = ROOT / "out" / "contact_sheets"
+
+from common import IMG_DIR, MANIFEST_CSV as MANIFEST, OUT_DIR as _OUT  # noqa: E402
+
+OUT_DIR = _OUT / "contact_sheets"
 
 # 한글 품명은 시트에 넣지 않는다(폰트 의존을 피함). 색인 번호와 품번만 표기하고
 # 품명은 라벨링 HTML에서 브라우저 폰트로 보여 준다.

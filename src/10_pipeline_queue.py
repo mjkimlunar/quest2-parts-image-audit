@@ -37,13 +37,12 @@ from pathlib import Path
 
 import requests
 
-from common import LABEL_KO, NEEDS_PHOTO, OUT_DIR
+from common import DATA_DIR, LABEL_KO, MANIFEST_CSV, NEEDS_PHOTO, OUT_DIR
 from ocr_rules import classify
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CSV = Path(r"C:\mywork\ltpt-dev\data\raw\스마트스토어상품_20260725_210519.csv")
-FULL_IMG_DIR = ROOT / "data" / "full_images"
-SAMPLE_IMG_DIR = ROOT / "data" / "sample_images"
+FULL_IMG_DIR = DATA_DIR / "full_images"
 OCR_CACHE = OUT_DIR / "ocr_raw_full.json"
 SAMPLE_CACHE = OUT_DIR / "ocr_raw.json"
 QUEUE_OUT = OUT_DIR / "photo_queue.csv"
@@ -128,7 +127,7 @@ def main() -> int:
     # 표본 캐시는 파일명이 키라 URL 해시로 옮겨 붙인다
     sample_by_sha: dict[str, dict] = {}
     if sample_cache:
-        man = ROOT / "data" / "sample_manifest.csv"
+        man = MANIFEST_CSV
         if man.exists():
             with open(man, encoding="utf-8-sig", newline="") as f:
                 for m in csv.DictReader(f):

@@ -33,8 +33,9 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CSV = Path(r"C:\mywork\ltpt-dev\data\raw\스마트스토어상품_20260725_210519.csv")
-IMG_DIR = ROOT / "data" / "sample_images"
-MANIFEST = ROOT / "data" / "sample_manifest.csv"
+
+# 쓰는 곳은 common 이 정한다. PARTS_AUDIT_DATA 로 데모와 실제를 갈라 놓기 위함이다.
+from common import DATA_DIR, IMG_DIR, MANIFEST_CSV as MANIFEST  # noqa: E402
 
 COL_CODE = "판매자상품코드"
 COL_NAME = "상품명"
@@ -153,6 +154,16 @@ def main() -> int:
         if dest.exists() and not args.overwrite:
             status = "skip"
             skipped += 1
+        elif not url.lower().startswith(("http://", "https://")):
+            # 데모 자료(src/00)는 URL 자리에 로컬 경로를 넣는다.
+            # 내려받지 않고 복사한다. 그래야 원본 CSV 없이도 01~13 이 그대로 돈다.
+            try:
+                dest.write_bytes(Path(url).read_bytes())
+                status = "copy"
+                ok += 1
+            except Exception as e:  # noqa: BLE001
+                status = f"fail:{type(e).__name__}"
+                failed += 1
         else:
             try:
                 resp = session.get(url, timeout=args.timeout)

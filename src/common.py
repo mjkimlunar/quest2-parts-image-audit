@@ -5,12 +5,30 @@
 """
 
 import csv
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IMG_DIR = ROOT / "data" / "sample_images"
-LABELS_CSV = ROOT / "data" / "labels_ground_truth.csv"
-OUT_DIR = ROOT / "out"
+
+# 작업 폴더를 환경변수로 갈라 둔다.
+#
+# 데모 자료(src/00)를 돌릴 때 실제 결과를 덮어쓰지 않기 위해서다.
+# 이것이 없으면 데모를 한 번 돌리는 순간 data/sample_manifest.csv 와
+# labels_ground_truth.csv 가 가짜 자료로 바뀌고, 실제 라벨 300건이 사라진다.
+#
+#   실제:  (설정 없음)                      -> data/, out/
+#   데모:  PARTS_AUDIT_DATA=data/demo_run
+#          PARTS_AUDIT_OUT=out/demo_run     -> 그쪽에만 쓴다
+DATA_DIR = Path(os.environ.get("PARTS_AUDIT_DATA") or (ROOT / "data"))
+OUT_DIR = Path(os.environ.get("PARTS_AUDIT_OUT") or (ROOT / "out"))
+if not DATA_DIR.is_absolute():
+    DATA_DIR = ROOT / DATA_DIR
+if not OUT_DIR.is_absolute():
+    OUT_DIR = ROOT / OUT_DIR
+
+IMG_DIR = DATA_DIR / "sample_images"
+MANIFEST_CSV = DATA_DIR / "sample_manifest.csv"
+LABELS_CSV = DATA_DIR / "labels_ground_truth.csv"
 
 LABELS = ["card_generated", "payment_placeholder", "category_stock", "real_photo"]
 
