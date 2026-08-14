@@ -1,0 +1,3658 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>부품 상품이미지 라벨 검수 (300건)</title>
+<style>
+  body { font-family: "Malgun Gothic", system-ui, sans-serif; margin: 0; background:#f8fafc; color:#0f172a; }
+  header { position: sticky; top:0; background:#fff; border-bottom:1px solid #e2e8f0;
+            padding:14px 20px; z-index:10; }
+  h1 { font-size:17px; margin:0 0 8px; }
+  .chip { display:inline-block; color:#fff; padding:3px 9px; border-radius:99px;
+           font-size:12px; margin-right:6px; }
+  .note, .warn { font-size:12.5px; margin:8px 0 0; color:#475569; }
+  .warn { color:#b91c1c; font-weight:600; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(190px,1fr));
+           gap:12px; padding:16px 20px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:8px;
+           overflow:hidden; margin:0; }
+  .card.wrong { border:2px solid #dc2626; }
+  .card img { width:100%; aspect-ratio:1; object-fit:contain; background:#f1f5f9;
+               display:block; }
+  figcaption { padding:7px 9px; font-size:11.5px; line-height:1.45; }
+  .idx { color:#94a3b8; font-size:10.5px; }
+  .code { font-family:Consolas,monospace; font-weight:700; }
+  .name { color:#475569; height:2.9em; overflow:hidden; }
+  .tag { display:inline-block; color:#fff; padding:2px 7px; border-radius:4px;
+          font-size:11px; margin-top:4px; }
+  .pred { margin-top:4px; font-size:11px; font-weight:600; }
+  .pred.good { color:#15803d; } .pred.bad { color:#dc2626; }
+  button { font:inherit; font-size:12px; padding:4px 10px; margin-right:5px;
+            border:1px solid #cbd5e1; background:#fff; border-radius:5px; cursor:pointer; }
+  button.on { background:#0f172a; color:#fff; }
+</style></head><body>
+<header>
+  <h1>부품 상품이미지 라벨 검수 &middot; 표본 300건</h1>
+  <div><span class="chip" style="background:#c2410c">생성카드 101</span> <span class="chip" style="background:#6b7280">개인결제 50</span> <span class="chip" style="background:#a16207">카테고리공용 51</span> <span class="chip" style="background:#15803d">실물사진 98</span></div>
+  <div style="margin-top:9px">
+    <button class="on" data-f="all">전체</button>
+    <button data-f="card_generated">생성카드</button><button data-f="payment_placeholder">개인결제</button><button data-f="category_stock">카테고리공용</button><button data-f="real_photo">실물사진</button>
+    <button data-f="wrong">틀린 것만</button>
+  </div>
+  <p class="warn">예측 얹음: predictions_C3_ocr_plus_share.csv · 틀린 칸 1건 (붉은 테두리)</p>
+</header>
+<div class="grid">
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__0210000100__d688a2f9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#0 · S1_codename</div>
+        <div class="code">0210000100</div>
+        <div class="name">오일－기어 (LSD)85W90 K GL-4 0210000100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.617481</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__1140308286K__e130444c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#1 · S1_codename</div>
+        <div class="code">1140308286K</div>
+        <div class="name">볼트 1140308286K 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.773133</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__218102P100__ef0db825.jpg" alt="">
+      <figcaption>
+        <div class="idx">#2 · S1_codename</div>
+        <div class="code">218102P100</div>
+        <div class="name">브라케트 어셈블리－엔진 마운팅 218102P100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.904553</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__21810D9500__21c8493a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#3 · S1_codename</div>
+        <div class="code">21810D9500</div>
+        <div class="name">브라케트 어셈블리－엔진 마운팅 21810D9500 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.770031</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__218302P950__06016897.jpg" alt="">
+      <figcaption>
+        <div class="idx">#4 · S1_codename</div>
+        <div class="code">218302P950</div>
+        <div class="name">브라켓 어셈블리-트랜스미션 마운팅 218302P950 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.835267</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__21830A8000__6a986d1d.jpg" alt="">
+      <figcaption>
+        <div class="idx">#5 · S1_codename</div>
+        <div class="code">21830A8000</div>
+        <div class="name">브라켓 어셈블리-트랜스미션 마운팅 21830A8000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.617466</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__219504R000__32b5ac18.jpg" alt="">
+      <figcaption>
+        <div class="idx">#6 · S1_codename</div>
+        <div class="code">219504R000</div>
+        <div class="name">브라켓 어셈블리-롤로드 219504R000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.641062</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__2312403HA0__2be11645.jpg" alt="">
+      <figcaption>
+        <div class="idx">#7 · S1_codename</div>
+        <div class="code">2312403HA0</div>
+        <div class="name">풀리－댐퍼 2312403HA0 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.842411</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__2312439004__91a30180.jpg" alt="">
+      <figcaption>
+        <div class="idx">#8 · S1_codename</div>
+        <div class="code">2312439004</div>
+        <div class="name">풀리－댐퍼 2312439004 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.740137</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__251002E271__f7321d37.jpg" alt="">
+      <figcaption>
+        <div class="idx">#9 · S1_codename</div>
+        <div class="code">251002E271</div>
+        <div class="name">펌프 어셈블리－쿨런트 251002E271 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.905831</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__2510042700__17f70fc2.jpg" alt="">
+      <figcaption>
+        <div class="idx">#10 · S1_codename</div>
+        <div class="code">2510042700</div>
+        <div class="name">펌프 어셈블리－쿨런트 2510042700 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.901855</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252122A112__2b2d6535.jpg" alt="">
+      <figcaption>
+        <div class="idx">#11 · S1_codename</div>
+        <div class="code">252122A112</div>
+        <div class="name">겉벨트 V-리브트벨트  5PK1848 252122A112 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.922752</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252122MHA0__68c592b4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#12 · S1_codename</div>
+        <div class="code">252122MHA0</div>
+        <div class="name">겉벨트 V-리브트벨트 252122MHA0 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.922752</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252802G000__ecf6b93a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#13 · S1_codename</div>
+        <div class="code">252802G000</div>
+        <div class="name">텐셔너 어셈블리 (2528125000) 252802G000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.731248</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252812R001__a05cd32a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#14 · S1_codename</div>
+        <div class="code">252812R001</div>
+        <div class="name">텐셔너 어셈블리 252812R001 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.718277</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252853C100__a1716626.jpg" alt="">
+      <figcaption>
+        <div class="idx">#15 · S1_codename</div>
+        <div class="code">252853C100</div>
+        <div class="name">볼트－아이들러 252853C100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.477492</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__252872C000__78e210eb.jpg" alt="">
+      <figcaption>
+        <div class="idx">#16 · S1_codename</div>
+        <div class="code">252872C000</div>
+        <div class="name">아이들-드라이브 벨트 252872C000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.518149</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__2730103200__181de53b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#17 · S1_codename</div>
+        <div class="code">2730103200</div>
+        <div class="name">코일 어셈블리－이그니션 2730103200 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.719301</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__284102A300__962ef2b4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#18 · S1_codename</div>
+        <div class="code">284102A300</div>
+        <div class="name">밸브　어셈블리－ＥＧＲ 284102A300 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.749645</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__3111007650DS__7fd31a2a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#19 · S1_codename</div>
+        <div class="code">3111007650-DS</div>
+        <div class="name">[예약상품-3일소요] 컴플리트－연료 펌프 3111007650-DS 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.902271</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__31110A5900__a41995c2.jpg" alt="">
+      <figcaption>
+        <div class="idx">#20 · S1_codename</div>
+        <div class="code">31110A5900</div>
+        <div class="name">컴플리트－연료 펌프 31110A5900 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.357016</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__3921004010__e49f8d22.jpg" alt="">
+      <figcaption>
+        <div class="idx">#21 · S1_codename</div>
+        <div class="code">3921004010</div>
+        <div class="name">센서 앗세이－옥션 리어 3921004010 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.320872</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__392102B230__9dd5f7fc.jpg" alt="">
+      <figcaption>
+        <div class="idx">#22 · S1_codename</div>
+        <div class="code">392102B230</div>
+        <div class="name">센서 어셈블리－산소 392102B230 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848383</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__392102G650__9a3b99ed.jpg" alt="">
+      <figcaption>
+        <div class="idx">#23 · S1_codename</div>
+        <div class="code">392102G650</div>
+        <div class="name">센서 어셈블리-산소 리어 392102G650 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.606916</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__392103CCB0__63dd70c4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#24 · S1_codename</div>
+        <div class="code">392103CCB0</div>
+        <div class="name">[예약상품] 센서 어셈블리－산소 후론트(우측)갈색 커넥터 392103CCB0 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.691290</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__394004A400__7b5ce5d7.jpg" alt="">
+      <figcaption>
+        <div class="idx">#25 · S1_codename</div>
+        <div class="code">394004A400</div>
+        <div class="name">솔레노이드밸브＆(VGT)－러버 394004A400 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.633757</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__517122F100__b40e6861.jpg" alt="">
+      <figcaption>
+        <div class="idx">#26 · S1_codename</div>
+        <div class="code">517122F100</div>
+        <div class="name">디스크－프론트 517122F100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.495159</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__51712B1700__159b95db.jpg" alt="">
+      <figcaption>
+        <div class="idx">#27 · S1_codename</div>
+        <div class="code">51712B1700</div>
+        <div class="name">디스크-프론트 휠 브레이크 51712B1700 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.495159</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__529600T100__1e496432.jpg" alt="">
+      <figcaption>
+        <div class="idx">#28 · S1_codename</div>
+        <div class="code">529600T100</div>
+        <div class="name">커버　어셈블리－휠 529600T100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.817704</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__52960G5120__9e475262.jpg" alt="">
+      <figcaption>
+        <div class="idx">#29 · S1_codename</div>
+        <div class="code">52960G5120</div>
+        <div class="name">휠캡 52960G5120 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.852223</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__548304D000__2576837a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#30 · S1_codename</div>
+        <div class="code">548304D000</div>
+        <div class="name">링크－프론트 스태빌라이저 왼쪽 548304D000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.522396</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__548403T000__20cce8c9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#31 · S1_codename</div>
+        <div class="code">548403T000</div>
+        <div class="name">링크 어셈블리-프론트 스태빌라이저 우측 548403T000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.665400</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__581103J010__c6ca24a1.jpg" alt="">
+      <figcaption>
+        <div class="idx">#32 · S1_codename</div>
+        <div class="code">581103J010</div>
+        <div class="name">브레이크 어셈블리-프론트 좌측 581103J010 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.417863</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__58110D4100__2157dc27.jpg" alt="">
+      <figcaption>
+        <div class="idx">#33 · S1_codename</div>
+        <div class="code">58110D4100</div>
+        <div class="name">브레이크 어셈블리-프론트 좌측 58110D4100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.852915</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__581302K500__64133e0b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#34 · S1_codename</div>
+        <div class="code">581302K500</div>
+        <div class="name">브레이크 어셈블리-프론트 우측 581302K500 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.896606</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__581304D000__bbd5ca05.jpg" alt="">
+      <figcaption>
+        <div class="idx">#35 · S1_codename</div>
+        <div class="code">581304D000</div>
+        <div class="name">브레이크 어셈블리－프론트 우측 581304D000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.913013</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__58130G8000__c7ca8611.jpg" alt="">
+      <figcaption>
+        <div class="idx">#36 · S1_codename</div>
+        <div class="code">58130G8000</div>
+        <div class="name">브레이크 어셈블리-프론트 우측 58130G8000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.913456</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__583024HA30__9b184b9c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#37 · S1_codename</div>
+        <div class="code">583024HA30</div>
+        <div class="name">리어 브레이크 패드  583024HA30 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.616905</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__8113039001__cd350079.jpg" alt="">
+      <figcaption>
+        <div class="idx">#38 · S1_codename</div>
+        <div class="code">8113039001</div>
+        <div class="name">래치 어셈블리－후드 8113039001 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.754495</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81130B2000__eca59897.jpg" alt="">
+      <figcaption>
+        <div class="idx">#39 · S1_codename</div>
+        <div class="code">81130B2000</div>
+        <div class="name">록 어셈블리-후드 좌측 81130B2000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.547175</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81130R0000__65386979.jpg" alt="">
+      <figcaption>
+        <div class="idx">#40 · S1_codename</div>
+        <div class="code">81130R0000</div>
+        <div class="name">래치 어셈블리－후드 81130R0000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.579405</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__8117007500__ab700c71.jpg" alt="">
+      <figcaption>
+        <div class="idx">#41 · S1_codename</div>
+        <div class="code">8117007500</div>
+        <div class="name">로드 어셈블리－후드 스테이 8117007500 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.570412</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__811901D100__413be267.jpg" alt="">
+      <figcaption>
+        <div class="idx">#42 · S1_codename</div>
+        <div class="code">811901D100</div>
+        <div class="name">케이블 어셈블리－후드 래치 릴리스 811901D100 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.880116</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__811904D000__32cf4487.jpg" alt="">
+      <figcaption>
+        <div class="idx">#43 · S1_codename</div>
+        <div class="code">811904D000</div>
+        <div class="name">케이블 어셈블리－후드 래치 릴리스 811904D000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.841610</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__812102G010__3fed9729.jpg" alt="">
+      <figcaption>
+        <div class="idx">#44 · S1_codename</div>
+        <div class="code">812102G010</div>
+        <div class="name">스트라이커 어셈블리－트렁크 리드(3K000 812102G010 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.688653</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__812301Y000__86bbb4df.jpg" alt="">
+      <figcaption>
+        <div class="idx">#45 · S1_codename</div>
+        <div class="code">812301Y000</div>
+        <div class="name">래치 어셈블리－테일 게이트 812301Y000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.915306</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81230D3000__e7e58eea.jpg" alt="">
+      <figcaption>
+        <div class="idx">#46 · S1_codename</div>
+        <div class="code">81230D3000</div>
+        <div class="name">투싼TL/스포티지QL 래치 어셈블리－테일 게이트 81230D3000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.915306</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__813101Y030__0158d066.jpg" alt="">
+      <figcaption>
+        <div class="idx">#47 · S1_codename</div>
+        <div class="code">813101Y030</div>
+        <div class="name">래치 어셈블리－프론트 도어 좌측 813101Y030 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.808999</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__813103W000__e39eb3a8.jpg" alt="">
+      <figcaption>
+        <div class="idx">#48 · S1_codename</div>
+        <div class="code">813103W000</div>
+        <div class="name">래치  액츄에이터 어셈블리－프론트 도어 좌측 813103W000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.700227</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__813201D020__e3bb257a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#49 · S1_codename</div>
+        <div class="code">813201D020</div>
+        <div class="name">래치 &amp; 액츄에이터 어셈블리－프론트 도어 우측 813201D020 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.810543</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__813204E020__b57f606e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#50 · S1_codename</div>
+        <div class="code">813204E020</div>
+        <div class="name">래치&amp;액츄에이터 어셈블리－프론트 도어 오버라 813204E020 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.810543</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81350A3000__ee4b8b61.jpg" alt="">
+      <figcaption>
+        <div class="idx">#51 · S1_codename</div>
+        <div class="code">81350A3000</div>
+        <div class="name">스트라이커 앗세이－도어 81350A3000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.704074</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81410A3000__ff7b2d6c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#52 · S1_codename</div>
+        <div class="code">81410A3000</div>
+        <div class="name">래치 어셈블리－리어 도어 좌측 81410A3000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.677816</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__814203E000__57f441da.jpg" alt="">
+      <figcaption>
+        <div class="idx">#53 · S1_codename</div>
+        <div class="code">814203E000</div>
+        <div class="name">래치 어셈블리－리어 도어 우측 814203E000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.780212</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81420M6000__064e4707.jpg" alt="">
+      <figcaption>
+        <div class="idx">#54 · S1_codename</div>
+        <div class="code">81420M6000</div>
+        <div class="name">래치 어셈블리－리어 도어 우측 81420M6000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.802311</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__81590A3001__abc4a27e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#55 · S1_codename</div>
+        <div class="code">81590A3001</div>
+        <div class="name">캐치 &amp; 케이블 어셈블리－연료 필러 도어 81590A3001 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.819824</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__863004E000__4cad0a0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#56 · S1_codename</div>
+        <div class="code">863004E000</div>
+        <div class="name">데칼－기아　모터스 863004E000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.793883</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__863154E020__25408410.jpg" alt="">
+      <figcaption>
+        <div class="idx">#57 · S1_codename</div>
+        <div class="code">863154E020</div>
+        <div class="name">엠블렘－봉고III 1.4톤，좌 863154E020 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.658346</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876101F820__5e13fee9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#58 · S1_codename</div>
+        <div class="code">876101F820</div>
+        <div class="name">밀러 앗세이－아웃사이드 리어 뷰 좌 876101F820 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.858540</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876102P060__8d3c19a9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#59 · S1_codename</div>
+        <div class="code">876102P060</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 876102P060 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.629108</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610A3500ABP__7bc284b7.jpg" alt="">
+      <figcaption>
+        <div class="idx">#60 · S1_codename</div>
+        <div class="code">87610A3500ABP</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 87610A3500ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.627966</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610C50014SS__82124993.jpg" alt="">
+      <figcaption>
+        <div class="idx">#61 · S1_codename</div>
+        <div class="code">87610C50014SS</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 87610C50014SS 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.712972</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610C5490ABP__23b30457.jpg" alt="">
+      <figcaption>
+        <div class="idx">#62 · S1_codename</div>
+        <div class="code">87610C5490ABP</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 오로라블랙펄 87610C5490ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.712972</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610D9021SWP__20862b89.jpg" alt="">
+      <figcaption>
+        <div class="idx">#63 · S1_codename</div>
+        <div class="code">87610D9021SWP</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 87610D9021SWP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.645997</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610G5020SWP__1840324b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#64 · S1_codename</div>
+        <div class="code">87610G5020SWP</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 87610G5020SWP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.712972</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87610J6500ABP__d74f4cac.jpg" alt="">
+      <figcaption>
+        <div class="idx">#65 · S1_codename</div>
+        <div class="code">87610J6500ABP</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 오로라블랙펄 87610J6500ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.647010</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876131Y1003D__9514cb03.jpg" alt="">
+      <figcaption>
+        <div class="idx">#66 · S1_codename</div>
+        <div class="code">876131Y1003D</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 876131Y1003D 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.676464</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87613D9100A3R__6a37a628.jpg" alt="">
+      <figcaption>
+        <div class="idx">#67 · S1_codename</div>
+        <div class="code">87613D9100A3R</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87613D9100A3R 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.530206</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__8761607203ALM__18a07006.jpg" alt="">
+      <figcaption>
+        <div class="idx">#68 · S1_codename</div>
+        <div class="code">8761607203ALM</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 8761607203ALM 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876162F050__cb2b3fe4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#69 · S1_codename</div>
+        <div class="code">876162F050</div>
+        <div class="name">미러  홀더－아웃사이드 리어 우측 876162F050 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.776630</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616A3010A3D__6ea4e1b7.jpg" alt="">
+      <figcaption>
+        <div class="idx">#70 · S1_codename</div>
+        <div class="code">87616A3010A3D</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616A3010A3D 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616A3510KCS__fe099172.jpg" alt="">
+      <figcaption>
+        <div class="idx">#71 · S1_codename</div>
+        <div class="code">87616A3510KCS</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616A3510KCS 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616C5000ABT__5efcb4ca.jpg" alt="">
+      <figcaption>
+        <div class="idx">#72 · S1_codename</div>
+        <div class="code">87616C5000ABT</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616C5000ABT 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616F6000AGT__f149a826.jpg" alt="">
+      <figcaption>
+        <div class="idx">#73 · S1_codename</div>
+        <div class="code">87616F6000AGT</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616F6000AGT 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616L2000AGT__87a5e625.jpg" alt="">
+      <figcaption>
+        <div class="idx">#74 · S1_codename</div>
+        <div class="code">87616L2000AGT</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616L2000AGT 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87616R00104SS__3d083e42.jpg" alt="">
+      <figcaption>
+        <div class="idx">#75 · S1_codename</div>
+        <div class="code">87616R00104SS</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 좌측 87616R00104SS 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.848029</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876201W020AS__51232413.jpg" alt="">
+      <figcaption>
+        <div class="idx">#76 · S1_codename</div>
+        <div class="code">876201W020AS</div>
+        <div class="name">미러 서브-아웃사이드 리어뷰 우측 876201W020AS 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.471628</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876203R010__26fb686f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#77 · S1_codename</div>
+        <div class="code">876203R010</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 876203R010 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.921264</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876204E700__81560af8.jpg" alt="">
+      <figcaption>
+        <div class="idx">#78 · S1_codename</div>
+        <div class="code">876204E700</div>
+        <div class="name">미러 어셈블리－수동(통유리) 876204E700 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.922947</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620A9090SWP__9c7b8ff7.jpg" alt="">
+      <figcaption>
+        <div class="idx">#79 · S1_codename</div>
+        <div class="code">87620A9090SWP</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 87620A9090SWP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.558850</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620C5051ABP__38eb17cf.jpg" alt="">
+      <figcaption>
+        <div class="idx">#80 · S1_codename</div>
+        <div class="code">87620C5051ABP</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 87620C5051ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.535155</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620D4AF0ABP__1b4dea46.jpg" alt="">
+      <figcaption>
+        <div class="idx">#81 · S1_codename</div>
+        <div class="code">87620D4AF0ABP</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 87620D4AF0ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.535155</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620G5030B4U__65411a5b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#82 · S1_codename</div>
+        <div class="code">87620G5030B4U</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 87620G5030B4U 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.535155</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620L2040AGT__751f290d.jpg" alt="">
+      <figcaption>
+        <div class="idx">#83 · S1_codename</div>
+        <div class="code">87620L2040AGT</div>
+        <div class="name">미러 어셈블리-아웃사이드 리어 뷰 우측 87620L2040AGT 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.558850</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87620R0010ABP__492f6746.jpg" alt="">
+      <figcaption>
+        <div class="idx">#84 · S1_codename</div>
+        <div class="code">87620R0010ABP</div>
+        <div class="name">사이드미러 조수석 우측 오로라블랙펄 87620R0010ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.558850</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87623D9000UD__bc7265d7.jpg" alt="">
+      <figcaption>
+        <div class="idx">#85 · S1_codename</div>
+        <div class="code">87623D9000UD</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87623D9000UD 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.566546</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__8762607203L6__7e205850.jpg" alt="">
+      <figcaption>
+        <div class="idx">#86 · S1_codename</div>
+        <div class="code">8762607203L6</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 8762607203L6 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.632829</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__876262T010AB3U__89d39e2c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#87 · S1_codename</div>
+        <div class="code">876262T010AB3U</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 876262T010AB3U 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.714746</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87626A3510ABB__02095772.jpg" alt="">
+      <figcaption>
+        <div class="idx">#88 · S1_codename</div>
+        <div class="code">87626A3510ABB</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87626A3510ABB 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.627205</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87626C5000ABP__4afb2600.jpg" alt="">
+      <figcaption>
+        <div class="idx">#89 · S1_codename</div>
+        <div class="code">87626C5000ABP</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87626C5000ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.627205</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87626F6000C3S__38b960d8.jpg" alt="">
+      <figcaption>
+        <div class="idx">#90 · S1_codename</div>
+        <div class="code">87626F6000C3S</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87626F6000C3S 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.627205</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87626L2000KLG__0124a552.jpg" alt="">
+      <figcaption>
+        <div class="idx">#91 · S1_codename</div>
+        <div class="code">87626L2000KLG</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87626L2000KLG 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.513349</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__87626R0010ABP__a41ea121.jpg" alt="">
+      <figcaption>
+        <div class="idx">#92 · S1_codename</div>
+        <div class="code">87626R0010ABP</div>
+        <div class="name">스캘프-아웃 사이드 리어 뷰 미러 우측 87626R0010ABP 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.627205</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__88830A3000GAH__e61514b8.jpg" alt="">
+      <figcaption>
+        <div class="idx">#93 · S1_codename</div>
+        <div class="code">88830A3000GAH</div>
+        <div class="name">[예약-재고문의] 버클 어셈블리-프론트 시트 벨트 좌측 88830A3000GAH 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.685578</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__888404E100GW__a53c4d8b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#94 · S1_codename</div>
+        <div class="code">888404E100GW</div>
+        <div class="name">버클 어셈블리-프론트 시트 벨트 우측 888404E100GW 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.955688</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__912001M010__d05155cf.jpg" alt="">
+      <figcaption>
+        <div class="idx">#95 · S1_codename</div>
+        <div class="code">912001M010</div>
+        <div class="name">와이어링 어셈블리－엔진 912001M010 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.559990</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__912012T131__9cbc111e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#96 · S1_codename</div>
+        <div class="code">912012T131</div>
+        <div class="name">와이어링 어셈블리－프론트 912012T131 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.408734</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__912701F040__c920ae74.jpg" alt="">
+      <figcaption>
+        <div class="idx">#97 · S1_codename</div>
+        <div class="code">912701F040</div>
+        <div class="name">와이어링　앗세이－프론트 912701F040 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.370046</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__97128A5000__934a4683.jpg" alt="">
+      <figcaption>
+        <div class="idx">#98 · S1_codename</div>
+        <div class="code">97128A5000</div>
+        <div class="name">레지스터 97128A5000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.757002</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S1_codename__97133D2000__27af1205.jpg" alt="">
+      <figcaption>
+        <div class="idx">#99 · S1_codename</div>
+        <div class="code">97133D2000</div>
+        <div class="name">차량용 에어컨필터 97133D2000 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.720744</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__1125110306B__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#100 · S2_shared</div>
+        <div class="code">1125110306B</div>
+        <div class="name">1125110306B 볼트 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__1140506256K__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#101 · S2_shared</div>
+        <div class="code">1140506256K</div>
+        <div class="name">1140506256K 볼트</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__1864316004N__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#102 · S2_shared</div>
+        <div class="code">1864316004N</div>
+        <div class="name">1864316004N  고객님 요청</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__1898006715AS__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#103 · S2_shared</div>
+        <div class="code">1898006715AS</div>
+        <div class="name">1898006715AS KET_090IIWP_2F_W_090  커넥터</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__215102B700__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#104 · S2_shared</div>
+        <div class="code">215102B700</div>
+        <div class="name">215102B700 팬어셈블리 엔진오일팬 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__21810A3000AS__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#105 · S2_shared</div>
+        <div class="code">21810A3000AS</div>
+        <div class="name">브라케트 어셈블리 엔진마운팅 21810A3000AS 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__218303V200__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#106 · S2_shared</div>
+        <div class="code">218303V200</div>
+        <div class="name">브라켓 어셈블리-트랜스미션 마운팅 218302T750 350 3V200 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__219303L300__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#107 · S2_shared</div>
+        <div class="code">219303L300</div>
+        <div class="name">브라케트 어셈블리 롤 스토퍼뒤 219303L300 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__2244125002__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#108 · S2_shared</div>
+        <div class="code">2244125002</div>
+        <div class="name">2244125002 가스켓-로커 커버</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__251002MHA1__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#109 · S2_shared</div>
+        <div class="code">251002MHA1</div>
+        <div class="name">251002MHA1 251242M800 펌프어셈블리 쿨런트 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__255002E272__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#110 · S2_shared</div>
+        <div class="code">255002E272</div>
+        <div class="name">255002E272 써머스탯 앗세이 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263002M000__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#111 · S2_shared</div>
+        <div class="code">263002M000</div>
+        <div class="name">아반떼 CN7/K3 BD 오일 필터 컴플리트앗세이 263002M000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263202A002__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#112 · S2_shared</div>
+        <div class="code">263202A002</div>
+        <div class="name">엔진 오일 필터 263202A002 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263202U000__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#113 · S2_shared</div>
+        <div class="code">263202U000</div>
+        <div class="name">엔진 오일 필터 263202U000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263203C30A__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#114 · S2_shared</div>
+        <div class="code">263203C30A</div>
+        <div class="name">엔진 오일 필터 263203C30A 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263203LTA0__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#115 · S2_shared</div>
+        <div class="code">263203LTA0</div>
+        <div class="name">엔진 오일 필터 263203LTA0 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__263502S001__b0220f0a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#116 · S2_shared</div>
+        <div class="code">263502S001</div>
+        <div class="name">서비스 키트－오일 필터 263502S001 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__264102B710__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#117 · S2_shared</div>
+        <div class="code">264102B710</div>
+        <div class="name">264102B710 쿨러 어셈블리 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__2811308000__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#118 · S2_shared</div>
+        <div class="code">2811308000</div>
+        <div class="name">에어크리너 에어필터 2811308000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__281132H000__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#119 · S2_shared</div>
+        <div class="code">281132H000</div>
+        <div class="name">에어크리너 에어필터  281132H000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__281132S000__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#120 · S2_shared</div>
+        <div class="code">281132S000</div>
+        <div class="name">에어크리너 에어필터  281132S000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__281133W500__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#121 · S2_shared</div>
+        <div class="code">281133W500</div>
+        <div class="name">에어크리너 에어필터 281133W500 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__281134D000__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#122 · S2_shared</div>
+        <div class="code">281134D000</div>
+        <div class="name">에어크리너 에어필터  281134D000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__28113A3500__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#123 · S2_shared</div>
+        <div class="code">28113A3500</div>
+        <div class="name">에어크리너 에어필터  28113A3500 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__28113B1000__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#124 · S2_shared</div>
+        <div class="code">28113B1000</div>
+        <div class="name">에어크리너 에어필터 28113B1000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__28113D3100__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#125 · S2_shared</div>
+        <div class="code">28113D3100</div>
+        <div class="name">에어크리너 에어필터  28113D3100 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__28113G6850__8a7a1504.jpg" alt="">
+      <figcaption>
+        <div class="idx">#126 · S2_shared</div>
+        <div class="code">28113G6850</div>
+        <div class="name">에어크리너 에어필터  28113G6850 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__281303L300__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#127 · S2_shared</div>
+        <div class="code">281303L300</div>
+        <div class="name">281303L300 호스 어셈블리 에어인테이크 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__2841104050__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#128 · S2_shared</div>
+        <div class="code">2841104050</div>
+        <div class="name">1220306167B 볼트외고객님요청</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__319112J000__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#129 · S2_shared</div>
+        <div class="code">319112J000</div>
+        <div class="name">모하비 전용 연료필터 어셈블리 319112J000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__3192226910__64f4cf85.jpg" alt="">
+      <figcaption>
+        <div class="idx">#130 · S2_shared</div>
+        <div class="code">3192226910</div>
+        <div class="name">연료필터 카트리지 3192226910 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.508573</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__319223E10A__64f4cf85.jpg" alt="">
+      <figcaption>
+        <div class="idx">#131 · S2_shared</div>
+        <div class="code">319223E10A</div>
+        <div class="name">연료필터 카트리지 키트 319223E10A 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.508573</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__31922H8900__64f4cf85.jpg" alt="">
+      <figcaption>
+        <div class="idx">#132 · S2_shared</div>
+        <div class="code">31922H8900</div>
+        <div class="name">연료필터 카트리지 31922H8900 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.508573</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__319701R900__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#133 · S2_shared</div>
+        <div class="code">319701R900</div>
+        <div class="name">연료필터 어셈블리 319701R900 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__319702W000__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#134 · S2_shared</div>
+        <div class="code">319702W000</div>
+        <div class="name">필터 어셈블리－연료 319702W000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__319704E150__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#135 · S2_shared</div>
+        <div class="code">319704E150</div>
+        <div class="name">필터 어셈블리－연료 319704E150 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__31970A9000__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#136 · S2_shared</div>
+        <div class="code">31970A9000</div>
+        <div class="name">연료 필터 어셈블리 31970A9000 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__31970C5950__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#137 · S2_shared</div>
+        <div class="code">31970C5950</div>
+        <div class="name">연료 필터 어셈블리 31970C5950 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__31970F6900__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#138 · S2_shared</div>
+        <div class="code">31970F6900</div>
+        <div class="name">연료필터 &amp; 브라케트 31970F6900 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__31970S1900__f69bc60f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#139 · S2_shared</div>
+        <div class="code">31970S1900</div>
+        <div class="name">필터 어셈블리－연료 31970S1900 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.643132</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__338164A700__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#140 · S2_shared</div>
+        <div class="code">338164A700</div>
+        <div class="name">338164A700  볼트 어셈블리-인젝터 클램프</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__39180__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#141 · S2_shared</div>
+        <div class="code">39180</div>
+        <div class="name">39180 외</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__392102F600__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#142 · S2_shared</div>
+        <div class="code">392102F600</div>
+        <div class="name">센서차압 392102A800 392102F600 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__394002G700__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#143 · S2_shared</div>
+        <div class="code">394002G700</div>
+        <div class="name">394002G700 전자식 웨이스트 게이트 엑츄에이터 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__467112J210WK__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#144 · S2_shared</div>
+        <div class="code">467112J210WK</div>
+        <div class="name">46711 2J210WK 기어봉 쉬프트 레버</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__52936B2100__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#145 · S2_shared</div>
+        <div class="code">52936B2100</div>
+        <div class="name">52936B2100  스템-TPMS</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__5295037000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#146 · S2_shared</div>
+        <div class="code">5295037000</div>
+        <div class="name">5295037000 너트</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__581011DA00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#147 · S2_shared</div>
+        <div class="code">581011DA00</div>
+        <div class="name">프론트 브레이크 패드  581011DA00현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__581012JA00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#148 · S2_shared</div>
+        <div class="code">581012JA00</div>
+        <div class="name">프론트 브레이크 패드 581012JA00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__581013LA11__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#149 · S2_shared</div>
+        <div class="code">581013LA11</div>
+        <div class="name">프론트 브레이크 패드  581013LA11 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__581013TA10__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#150 · S2_shared</div>
+        <div class="code">581013TA10</div>
+        <div class="name">프론트 브레이크 패드 581013TA10 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__581014EA00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#151 · S2_shared</div>
+        <div class="code">581014EA00</div>
+        <div class="name">프론트 브레이크 패드 581014EA00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101A3A05__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#152 · S2_shared</div>
+        <div class="code">58101A3A05</div>
+        <div class="name">프론트 브레이크 패드  58101A3A05 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101A7A20__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#153 · S2_shared</div>
+        <div class="code">58101A7A20</div>
+        <div class="name">프론트 브레이크 패드 58101A7A20 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101B2A00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#154 · S2_shared</div>
+        <div class="code">58101B2A00</div>
+        <div class="name">프론트 브레이크 패드  58101B2A00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101D4A10__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#155 · S2_shared</div>
+        <div class="code">58101D4A10</div>
+        <div class="name">프론트 브레이크 패드  58101D4A10 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101E6A10__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#156 · S2_shared</div>
+        <div class="code">58101E6A10</div>
+        <div class="name">프론트 브레이크 패드  58101E6A10 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101F6A22__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#157 · S2_shared</div>
+        <div class="code">58101F6A22</div>
+        <div class="name">프론트 브레이크 패드  58101F6A00/58101F6A22 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101G8A00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#158 · S2_shared</div>
+        <div class="code">58101G8A00</div>
+        <div class="name">프론트 브레이크 패드  58101G8A00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101J6A10__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#159 · S2_shared</div>
+        <div class="code">58101J6A10</div>
+        <div class="name">프론트 브레이크 패드  58101J6A10 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101L1A02__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#160 · S2_shared</div>
+        <div class="code">58101L1A02</div>
+        <div class="name">프론트 브레이크 패드  58101L1A02 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58101R0A00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#161 · S2_shared</div>
+        <div class="code">58101R0A00</div>
+        <div class="name">프론트 브레이크 패드  58101R0A00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302A7B30__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#162 · S2_shared</div>
+        <div class="code">58302A7B30</div>
+        <div class="name">리어 브레이크 패드 58302A7B30 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302C1A00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#163 · S2_shared</div>
+        <div class="code">58302C1A00</div>
+        <div class="name">리어 브레이크 패드 8302C1A00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302D3A00__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#164 · S2_shared</div>
+        <div class="code">58302D3A00</div>
+        <div class="name">리어 브레이크 패드 58302D3A00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302D4A75__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#165 · S2_shared</div>
+        <div class="code">58302D4A75</div>
+        <div class="name">리어 브레이크 패드 58302D4A75 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302F6A50__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#166 · S2_shared</div>
+        <div class="code">58302F6A50</div>
+        <div class="name">리어 브레이크 패드 58302F6A50 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302J5A50__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#167 · S2_shared</div>
+        <div class="code">58302J5A50</div>
+        <div class="name">리어 브레이크 패드 58302J5A50 (브렘보) 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S2_shared__58302P2A30__1e4ab07c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#168 · S2_shared</div>
+        <div class="code">58302P2A30</div>
+        <div class="name">리어 브레이크 패드 58302P2A30 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__80100R0600OFB__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#169 · S2_shared</div>
+        <div class="code">80100R0600OFB</div>
+        <div class="name">80100R0600OFB 모듈어셈블리 스티어링휠에어백 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__81230C1500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#170 · S2_shared</div>
+        <div class="code">81230C1500</div>
+        <div class="name">래치 어셈블리－트렁크 리드 81230C1500 엑츄레이더 일체형 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__81260C1010__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#171 · S2_shared</div>
+        <div class="code">81260C1010</div>
+        <div class="name">아웃사이드 핸들 &amp; 록 어셈블리 트렁크 리드 81260C1010 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__81260F6500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#172 · S2_shared</div>
+        <div class="code">81260F6500</div>
+        <div class="name">아웃사이드 핸들 &amp; 록 어셈블리－트렁크 리드 81260F6500 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__81445A9000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#173 · S2_shared</div>
+        <div class="code">81445A9000</div>
+        <div class="name">81445A9000 스트라이커 어셈블리－프론트 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__81754C5010WK__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#174 · S2_shared</div>
+        <div class="code">81754C5010WK</div>
+        <div class="name">그립 캡－테일게이트 트림 81754C5010WK</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__823152P000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#175 · S2_shared</div>
+        <div class="code">823152P000</div>
+        <div class="name">823152P000 도어트립 클립 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__826513R030DS__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#176 · S2_shared</div>
+        <div class="code">826513R030-DS</div>
+        <div class="name">826513R030-DS K7운전석 LH 도장별도 핸들도어 아웃사이드 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S2_shared__82651L8200ABP__22e539f2.png" alt="">
+      <figcaption>
+        <div class="idx">#177 · S2_shared</div>
+        <div class="code">82651L8200ABP</div>
+        <div class="name">82651L8200ABP  핸들 어셈블리-도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__82652D4020ABP__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#178 · S2_shared</div>
+        <div class="code">82652D4020ABP</div>
+        <div class="name">82652D4020ABP 커버프론트도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__826604D030U4__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#179 · S2_shared</div>
+        <div class="code">826604D030U4</div>
+        <div class="name">826604D030U4  핸들 어셈블리-프론트 도어 아웃사이드,우측 고객님요청</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__831913K030__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#180 · S2_shared</div>
+        <div class="code">831913K030</div>
+        <div class="name">831913K030  플러그－홀 (4개)</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__83855R0500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#181 · S2_shared</div>
+        <div class="code">83855R0500</div>
+        <div class="name">83855R0500 웨저스트립 리어도어핀치 좌</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S2_shared__86300L8000__ad95b3b1.jpg" alt="">
+      <figcaption>
+        <div class="idx">#182 · S2_shared</div>
+        <div class="code">86300L8000</div>
+        <div class="name">K8 기아 신형 엠블렘 KIA 86300L8000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__863202T000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#183 · S2_shared</div>
+        <div class="code">863202T000</div>
+        <div class="name">863202T000 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__863572T000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#184 · S2_shared</div>
+        <div class="code">863572T000</div>
+        <div class="name">863572T000 범퍼 스트립 고무 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__865952T500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#185 · S2_shared</div>
+        <div class="code">865952T500</div>
+        <div class="name">범퍼핀 865952T500 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__87610S8220WC9__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#186 · S2_shared</div>
+        <div class="code">87610S8220WC9</div>
+        <div class="name">87610S8220WC9 사이드미러 운전석 화이트크림 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__87613H8000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#187 · S2_shared</div>
+        <div class="code">87613H8000</div>
+        <div class="name">램프 어셈블리-아웃사이드 미러 좌측 87613H8000 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__87615A9100__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#188 · S2_shared</div>
+        <div class="code">87615A9100</div>
+        <div class="name">87615A9100  하우징 커버-아우터 사이드 리어 뷰 미러,좌측</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__876203R811DS__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#189 · S2_shared</div>
+        <div class="code">876203R811-DS</div>
+        <div class="name">876203R811-DS 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__87623H8000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#190 · S2_shared</div>
+        <div class="code">87623H8000</div>
+        <div class="name">램프 어셈블리-아웃사이드 미러 우측  87623H8000 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__87771D4500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#191 · S2_shared</div>
+        <div class="code">87771D4500</div>
+        <div class="name">87771D4500 휀다가니쉬</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__88193C5SA1__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#192 · S2_shared</div>
+        <div class="code">88193C5SA1</div>
+        <div class="name">88193C5SA1 스위치 어셈블리 파워 프론트 시트 좌측</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__88830AA500NNB__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#193 · S2_shared</div>
+        <div class="code">88830AA500NNB</div>
+        <div class="name">88830AA500NNB 버클 어셈블리-프론트 시트 벨트,좌측</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__89A38R0510OFB__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#194 · S2_shared</div>
+        <div class="code">89A38R0510OFB</div>
+        <div class="name">89A38R0510OFB  보드 어셈블리－서드시트 백 좌측</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__934903N000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#195 · S2_shared</div>
+        <div class="code">934903N000</div>
+        <div class="name">컨택트 어셈블리－클럭 스프링 934903N000 현대모비스 순정품</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__95420C6500__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#196 · S2_shared</div>
+        <div class="code">95420C6500</div>
+        <div class="name">95420C6500  스마트키 안테나</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__971292J000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#197 · S2_shared</div>
+        <div class="code">971292J000</div>
+        <div class="name">971292J000 커버 어셈블리－에어 필터 고객님요청</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__98351C5600__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#198 · S2_shared</div>
+        <div class="code">98351C5600</div>
+        <div class="name">26 인치  와이퍼 리필고무 98351C5600</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="payment_placeholder">
+      <img loading="lazy" src="../data/sample_images/S2_shared__988111Y000__18c15634.jpg" alt="">
+      <figcaption>
+        <div class="idx">#199 · S2_shared</div>
+        <div class="code">988111Y000</div>
+        <div class="name">988111Y000 현대모비스</div>
+        <div class="tag" style="background:#6b7280">
+          개인결제 · 제외
+        </div>
+        <div class="pred good">✓ 예측 개인결제 · 0.999328</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0110000100__1dff2663.jpg" alt="">
+      <figcaption>
+        <div class="idx">#200 · S3_unique</div>
+        <div class="code">0110000100</div>
+        <div class="name">브레이크 오일(DOT-3)1L 0110000100 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0210000130__dd4af8fd.jpg" alt="">
+      <figcaption>
+        <div class="idx">#201 · S3_unique</div>
+        <div class="code">0210000130</div>
+        <div class="name">0210000130 하이포이드 기어오일 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0220000420__22236928.jpg" alt="">
+      <figcaption>
+        <div class="idx">#202 · S3_unique</div>
+        <div class="code">0220000420</div>
+        <div class="name">오일－기어 4&amp; K 하우징(데후) 0220000420 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__043002N100__cd930a34.jpg" alt="">
+      <figcaption>
+        <div class="idx">#203 · S3_unique</div>
+        <div class="code">043002N100</div>
+        <div class="name">트랜스미션오일 노란색 043002N100 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0450000115__ab6df8f2.jpg" alt="">
+      <figcaption>
+        <div class="idx">#204 · S3_unique</div>
+        <div class="code">0450000115</div>
+        <div class="name">오토미션오일[6속오토] ATF-SP-IV SAE 75W 0450000115 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0450000170__ef1edb61.jpg" alt="">
+      <figcaption>
+        <div class="idx">#205 · S3_unique</div>
+        <div class="code">0450000170</div>
+        <div class="name">오토 미션 오일 ATF-T4 6단 0450000170 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0510000141__f4dab4c9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#206 · S3_unique</div>
+        <div class="code">0510000141</div>
+        <div class="name">오일－엔진(GDI/터보) 0510000141 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0510000421__c3b9eb62.jpg" alt="">
+      <figcaption>
+        <div class="idx">#207 · S3_unique</div>
+        <div class="code">0510000421</div>
+        <div class="name">오일－엔진(프리미엄)4L 0510000421 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0510000481__b950dc55.jpg" alt="">
+      <figcaption>
+        <div class="idx">#208 · S3_unique</div>
+        <div class="code">0510000481</div>
+        <div class="name">오일－엔진(2.5 GDI  SN+ 0W 20 K7-2.5/DN8) 0510000481 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0520000130__85e63de6.jpg" alt="">
+      <figcaption>
+        <div class="idx">#209 · S3_unique</div>
+        <div class="code">0520000130</div>
+        <div class="name">오일-엔진(디젤) 0520000130 1리터 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0520000630__fa1d74d4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#210 · S3_unique</div>
+        <div class="code">0520000630</div>
+        <div class="name">디젤엔진오일 6리터 유로5 ACEA C2 5W30 0520000630 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0530000110__9f8a4e07.jpg" alt="">
+      <figcaption>
+        <div class="idx">#211 · S3_unique</div>
+        <div class="code">0530000110</div>
+        <div class="name">오일-엔진(LPG) 0530000110 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__0710000421__cc0c17e9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#212 · S3_unique</div>
+        <div class="code">0710000421</div>
+        <div class="name">부동액 고급형 핑크색 0710000421 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__21810A9000__55289859.jpg" alt="">
+      <figcaption>
+        <div class="idx">#213 · S3_unique</div>
+        <div class="code">21810A9000</div>
+        <div class="name">올뉴카니발 엔진미미 브라케트 어셈블리－엔진 마운팅 21810A9000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card wrong" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S3_unique__2630002503__add96b8e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#214 · S3_unique</div>
+        <div class="code">2630002503</div>
+        <div class="name">모닝/레이 가솔린 엔진 오일 필터 2630002503 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred bad">✗ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__273002S000__2fc84bb6.jpg" alt="">
+      <figcaption>
+        <div class="idx">#215 · S3_unique</div>
+        <div class="code">273002S000</div>
+        <div class="name">273002S000  코일 어셈블리－이그니션</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__310103L600__e0cd3dc5.jpg" alt="">
+      <figcaption>
+        <div class="idx">#216 · S3_unique</div>
+        <div class="code">310103L600</div>
+        <div class="name">주유캡 310103L600 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__314602R000__8352dd04.jpg" alt="">
+      <figcaption>
+        <div class="idx">#217 · S3_unique</div>
+        <div class="code">314602R000</div>
+        <div class="name">314602R000 연료라인모듈 저기압 현대모비스</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__37180Q5000__8ac493e5.jpg" alt="">
+      <figcaption>
+        <div class="idx">#218 · S3_unique</div>
+        <div class="code">37180Q5000</div>
+        <div class="name">37180Q5000 센서 앗세이배터리</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__5296007300__e4fbbedb.png" alt="">
+      <figcaption>
+        <div class="idx">#219 · S3_unique</div>
+        <div class="code">5296007300</div>
+        <div class="name">캡－휠 5296007300 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__529602F000__ee519189.png" alt="">
+      <figcaption>
+        <div class="idx">#220 · S3_unique</div>
+        <div class="code">529602F000</div>
+        <div class="name">허브－캡　앗세이 529602F000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__529603E200__fa402de0.jpg" alt="">
+      <figcaption>
+        <div class="idx">#221 · S3_unique</div>
+        <div class="code">529603E200</div>
+        <div class="name">[예약문의] 캡 어셈블리－휠 허브 529603E200 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__529603T500__8b222204.png" alt="">
+      <figcaption>
+        <div class="idx">#222 · S3_unique</div>
+        <div class="code">529603T500</div>
+        <div class="name">캡 어셈블리-휠 허브 529603T500 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__52960B2030__5298db0a.png" alt="">
+      <figcaption>
+        <div class="idx">#223 · S3_unique</div>
+        <div class="code">52960B2030</div>
+        <div class="name">캡 어셈블리 52960B2030 빨간색 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__52960H8200__020347ac.png" alt="">
+      <figcaption>
+        <div class="idx">#224 · S3_unique</div>
+        <div class="code">52960H8200</div>
+        <div class="name">휠캡 52960H8200 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__52960L1200__59ac3505.jpg" alt="">
+      <figcaption>
+        <div class="idx">#225 · S3_unique</div>
+        <div class="code">52960L1200</div>
+        <div class="name">휠캡 52960L1200 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__52960P2470__a3396f88.jpg" alt="">
+      <figcaption>
+        <div class="idx">#226 · S3_unique</div>
+        <div class="code">52960P2470</div>
+        <div class="name">휠캡 52960P2470 기아 신형마크 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S3_unique__581012JA40__061b5e2a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#227 · S3_unique</div>
+        <div class="code">581012JA40</div>
+        <div class="name">프론트 브레이크 패드 581012JA40 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="category_stock">
+      <img loading="lazy" src="../data/sample_images/S3_unique__581014DC00__426bc5ca.jpg" alt="">
+      <figcaption>
+        <div class="idx">#228 · S3_unique</div>
+        <div class="code">581014DC00</div>
+        <div class="name">프론트 브레이크 패드  581014DC00 현대모비스 순정품</div>
+        <div class="tag" style="background:#a16207">
+          카테고리공용 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 카테고리공용 · 0.561809</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__610284F000__409e4a16.jpg" alt="">
+      <figcaption>
+        <div class="idx">#229 · S3_unique</div>
+        <div class="code">610284F000</div>
+        <div class="name">610284F000 스토퍼 -포스트 1번</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__812601D000__1ef0e755.jpg" alt="">
+      <figcaption>
+        <div class="idx">#230 · S3_unique</div>
+        <div class="code">812601D000</div>
+        <div class="name">카렌스 트렁크 손잡이 핸들 어셈블리－테일 게이트 아웃사이드 812601D000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__812602G000__297dfb47.jpg" alt="">
+      <figcaption>
+        <div class="idx">#231 · S3_unique</div>
+        <div class="code">812602G000</div>
+        <div class="name">아웃 핸들＆스위치 앗세이-트렁크 리드 812602G000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__812602P500__f0aab685.jpg" alt="">
+      <figcaption>
+        <div class="idx">#232 · S3_unique</div>
+        <div class="code">812602P500</div>
+        <div class="name">아웃사이드 핸들 &amp; 록-트렁크 리드 812602P500 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__81260A5000__98687dfb.jpg" alt="">
+      <figcaption>
+        <div class="idx">#233 · S3_unique</div>
+        <div class="code">81260A5000</div>
+        <div class="name">핸들 어셈블리－테일 게이트 아웃사이 81260A5000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__81260F6010__63e2a83a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#234 · S3_unique</div>
+        <div class="code">81260F6010</div>
+        <div class="name">아웃사이드 핸들 &amp; 록 어셈블리－트렁크 리드 81260F6010 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__81260M6010__12d37409.jpg" alt="">
+      <figcaption>
+        <div class="idx">#235 · S3_unique</div>
+        <div class="code">81260M6010</div>
+        <div class="name">아웃사이드 핸들 &amp; 스위치 어셈블리-트렁크 리드 81260M6010 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826113L000WK__bc2c75c8.png" alt="">
+      <figcaption>
+        <div class="idx">#236 · S3_unique</div>
+        <div class="code">826113L000WK</div>
+        <div class="name">826113L000WK  하우징－프론트 도어 인사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82620G6010ASB__a724f901.png" alt="">
+      <figcaption>
+        <div class="idx">#237 · S3_unique</div>
+        <div class="code">82620G6010ASB</div>
+        <div class="name">82620G6010ASB 핸들 어셈블리－프론트 도어 인사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__8265007020__de18f6fe.jpg" alt="">
+      <figcaption>
+        <div class="idx">#238 · S3_unique</div>
+        <div class="code">8265007020</div>
+        <div class="name">8265007020 핸들－프론트 도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826503C021__97e44e4c.png" alt="">
+      <figcaption>
+        <div class="idx">#239 · S3_unique</div>
+        <div class="code">826503C021</div>
+        <div class="name">826503C021 핸들 어셈블리－프론트 도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826504D0103D__6d7013bc.png" alt="">
+      <figcaption>
+        <div class="idx">#240 · S3_unique</div>
+        <div class="code">826504D0103D</div>
+        <div class="name">826504D0103D 핸들 어셈블리-프론트 도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826511Y020CR__5a1ffe9e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#241 · S3_unique</div>
+        <div class="code">826511Y020CR</div>
+        <div class="name">826511Y020CR 핸들 앗세이－드라이버 아웃 사이드</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826512T010ABP__52ef8a64.png" alt="">
+      <figcaption>
+        <div class="idx">#242 · S3_unique</div>
+        <div class="code">826512T010ABP</div>
+        <div class="name">826512T010ABP 핸들 어셈블리－도어 아웃사이드</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826513V030AA__1453d19a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#243 · S3_unique</div>
+        <div class="code">826513V030AA</div>
+        <div class="name">826513V030AA  핸들 어셈블리-도어 아웃사이드</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651A7010__8eee0974.png" alt="">
+      <figcaption>
+        <div class="idx">#244 · S3_unique</div>
+        <div class="code">82651A7010</div>
+        <div class="name">82651A7010 핸들 어셈블리-도어 아웃사이드</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651A8000__690d5d7f.png" alt="">
+      <figcaption>
+        <div class="idx">#245 · S3_unique</div>
+        <div class="code">82651A8000</div>
+        <div class="name">82651A8000 핸들 어셈블리-도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651C5700SWP__695e1423.png" alt="">
+      <figcaption>
+        <div class="idx">#246 · S3_unique</div>
+        <div class="code">82651C5700SWP</div>
+        <div class="name">82651C5700SWP 핸들 어셈블리-도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651F6100ABP__36cfdcc5.png" alt="">
+      <figcaption>
+        <div class="idx">#247 · S3_unique</div>
+        <div class="code">82651F6100ABP</div>
+        <div class="name">올뉴K7 외캐치 프론트 도어 82651F6100ABP</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651G6520__238cf873.png" alt="">
+      <figcaption>
+        <div class="idx">#248 · S3_unique</div>
+        <div class="code">82651G6520</div>
+        <div class="name">82651G6520 핸들 어셈블리-도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82651P6400A2B__fbe9a3b8.png" alt="">
+      <figcaption>
+        <div class="idx">#249 · S3_unique</div>
+        <div class="code">82651P6400A2B</div>
+        <div class="name">82651P6400A2B 핸들 어셈블리-도어 아웃사이드 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826521M030__1e687a87.jpg" alt="">
+      <figcaption>
+        <div class="idx">#250 · S3_unique</div>
+        <div class="code">826521M030</div>
+        <div class="name">826521M030 커버－프론트 도어 아웃사이드 핸들 조수석(키홀 X</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826522J010SWP__e682441e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#251 · S3_unique</div>
+        <div class="code">826522J010SWP</div>
+        <div class="name">826522J010SWP 커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826522P030__561ce3a6.jpg" alt="">
+      <figcaption>
+        <div class="idx">#252 · S3_unique</div>
+        <div class="code">826522P030</div>
+        <div class="name">826522P030  커버－프론트 도어 아웃사이드 핸들 조수석</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826523L000__b38f6916.jpg" alt="">
+      <figcaption>
+        <div class="idx">#253 · S3_unique</div>
+        <div class="code">826523L000</div>
+        <div class="name">826523L000 커버－프론트 도어 아웃사이드 핸들 운전석</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826523R020ABT__67eaccd3.png" alt="">
+      <figcaption>
+        <div class="idx">#254 · S3_unique</div>
+        <div class="code">826523R020ABT</div>
+        <div class="name">[재고문의] 826523R020ABT 커버－프론트 도어 아웃 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652A3010M9Y__cb86873c.jpg" alt="">
+      <figcaption>
+        <div class="idx">#255 · S3_unique</div>
+        <div class="code">82652A3010M9Y</div>
+        <div class="name">82652A3010M9Y  커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652A70304SS__ddb921c9.png" alt="">
+      <figcaption>
+        <div class="idx">#256 · S3_unique</div>
+        <div class="code">82652A70304SS</div>
+        <div class="name">82652A70304SS 커버－프론트 도어 아웃사이드 핸들 조수석</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652A9030__ec1a2d89.jpg" alt="">
+      <figcaption>
+        <div class="idx">#257 · S3_unique</div>
+        <div class="code">82652A9030</div>
+        <div class="name">82652A9030  커버－프론트 아웃사이드 핸들 크롬</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652D4030SWP__6387e7de.jpg" alt="">
+      <figcaption>
+        <div class="idx">#258 · S3_unique</div>
+        <div class="code">82652D4030SWP</div>
+        <div class="name">82652D4030SWP  커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652F6000ABT__e9154309.jpg" alt="">
+      <figcaption>
+        <div class="idx">#259 · S3_unique</div>
+        <div class="code">82652F6000ABT</div>
+        <div class="name">82652F6000ABT 커버－프론트 도어 아웃사이드 핸들 좌측 플라티늄 그라파이트</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652J5010ABP__217da113.jpg" alt="">
+      <figcaption>
+        <div class="idx">#260 · S3_unique</div>
+        <div class="code">82652J5010ABP</div>
+        <div class="name">82652J5010ABP 커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652L8000ABP__c507bf1b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#261 · S3_unique</div>
+        <div class="code">82652L8000ABP</div>
+        <div class="name">82652L8000ABP 커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82652Q5050__26449e5e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#262 · S3_unique</div>
+        <div class="code">82652Q5050</div>
+        <div class="name">82652Q5050 커버－프론트 도어 아웃사이드 핸들 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82653J5000__a6ea9778.jpg" alt="">
+      <figcaption>
+        <div class="idx">#263 · S3_unique</div>
+        <div class="code">82653J5000</div>
+        <div class="name">82653J5000 패드-프론트 도어 아웃 핸들 힌지,좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826542P000__a0455adc.png" alt="">
+      <figcaption>
+        <div class="idx">#264 · S3_unique</div>
+        <div class="code">826542P000</div>
+        <div class="name">826542P000 패드-도어 아웃사이드 핸들,뒤</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82654L2000__d2741f09.jpg" alt="">
+      <figcaption>
+        <div class="idx">#265 · S3_unique</div>
+        <div class="code">82654L2000</div>
+        <div class="name">82654L2000 패드-프론트 도어 아웃 핸들 커버,좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826552J701__6ad1ed06.png" alt="">
+      <figcaption>
+        <div class="idx">#266 · S3_unique</div>
+        <div class="code">826552J701</div>
+        <div class="name">826552J701 베이스 어셈블리-프론트 도어 아웃사이드 핸들</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82655P1100__d62b847b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#267 · S3_unique</div>
+        <div class="code">82655P1100</div>
+        <div class="name">82655P1100  베이스 어셈블리-프론트 도어 아웃사이드 핸들</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826611Y010M9Y__57d6608b.jpg" alt="">
+      <figcaption>
+        <div class="idx">#268 · S3_unique</div>
+        <div class="code">826611Y010M9Y</div>
+        <div class="name">826611Y010M9Y 핸들 어셈블리-도어 아웃사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826613W710__40e970fd.png" alt="">
+      <figcaption>
+        <div class="idx">#269 · S3_unique</div>
+        <div class="code">826613W710</div>
+        <div class="name">826613W710 핸들 어셈블리－도어 아웃사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82661C5010__00818560.png" alt="">
+      <figcaption>
+        <div class="idx">#270 · S3_unique</div>
+        <div class="code">82661C5010</div>
+        <div class="name">82661C5010 핸들 어셈블리-도어 아웃사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82661D9710A3R__2cbbf8b5.png" alt="">
+      <figcaption>
+        <div class="idx">#271 · S3_unique</div>
+        <div class="code">82661D9710A3R</div>
+        <div class="name">82661D9710A3R 핸들 어셈블리-도어 아웃사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82661M6310SWP__dee7619f.jpg" alt="">
+      <figcaption>
+        <div class="idx">#272 · S3_unique</div>
+        <div class="code">82661M6310SWP</div>
+        <div class="name">82661M6310SWP  핸들 어셈블리-도어 아웃사이드 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826621R060PGU__fb5633ba.jpg" alt="">
+      <figcaption>
+        <div class="idx">#273 · S3_unique</div>
+        <div class="code">826621R060PGU</div>
+        <div class="name">826621R060PGU  커버－프론트 도어 아웃사이드 핸들 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826622G010__1e2e79fd.png" alt="">
+      <figcaption>
+        <div class="idx">#274 · S3_unique</div>
+        <div class="code">826622G010</div>
+        <div class="name">826622G010  커버－프론트 도어 아웃사이드 핸들 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__826622S010__778d0382.jpg" alt="">
+      <figcaption>
+        <div class="idx">#275 · S3_unique</div>
+        <div class="code">826622S010</div>
+        <div class="name">826622S010 커버－프론트 도어 아웃사이드 핸들,조수석</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82662A3010CA__1dc3d956.png" alt="">
+      <figcaption>
+        <div class="idx">#276 · S3_unique</div>
+        <div class="code">82662A3010CA</div>
+        <div class="name">82662A3010CA  커버－프론트 도어 아웃사이드 핸들 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82662B20101D__5867e809.jpg" alt="">
+      <figcaption>
+        <div class="idx">#277 · S3_unique</div>
+        <div class="code">82662B20101D</div>
+        <div class="name">82662B20101D  커버－프론트 도어 아웃사이드 핸들 조수석</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82662F6000ABP__b5eaaacd.png" alt="">
+      <figcaption>
+        <div class="idx">#278 · S3_unique</div>
+        <div class="code">82662F6000ABP</div>
+        <div class="name">82662F6000ABP  커버－프론트 도어 아웃사이드 전R  후L  후R</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82662G8020PG9__827e2ae6.png" alt="">
+      <figcaption>
+        <div class="idx">#279 · S3_unique</div>
+        <div class="code">82662G8020PG9</div>
+        <div class="name">82662G8020PG9  커버－프론트 도어 아웃사이드 핸들 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82662S9000__e3298038.png" alt="">
+      <figcaption>
+        <div class="idx">#280 · S3_unique</div>
+        <div class="code">82662S9000</div>
+        <div class="name">82662S9000  커버－프론트 도어 아웃사이드 핸들 우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82663Q5000__5242d6fa.jpg" alt="">
+      <figcaption>
+        <div class="idx">#281 · S3_unique</div>
+        <div class="code">82663Q5000</div>
+        <div class="name">82663Q5000 패드-프론트 도어 아웃 핸들 힌지,우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__82664Q5000__7f76fcb1.jpg" alt="">
+      <figcaption>
+        <div class="idx">#282 · S3_unique</div>
+        <div class="code">82664Q5000</div>
+        <div class="name">82664Q5000 패드-프론트 도어 아웃 핸들 커버,우측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86300A3500__9d943ea1.jpg" alt="">
+      <figcaption>
+        <div class="idx">#283 · S3_unique</div>
+        <div class="code">86300A3500</div>
+        <div class="name">레이 기아 신형 엠블렘 KIA 마크 86300A3500(후방) 19x4.5cm 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86300J6600__f39b19e9.jpg" alt="">
+      <figcaption>
+        <div class="idx">#284 · S3_unique</div>
+        <div class="code">86300J6600</div>
+        <div class="name">K9 2022 기아 신형 엠블렘-후면 KIA 86300J6600현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86300P2300__8a6b4ad3.jpg" alt="">
+      <figcaption>
+        <div class="idx">#285 · S3_unique</div>
+        <div class="code">86300P2300</div>
+        <div class="name">쏘렌토MQ4 기아 신형 엠블렘 KIA 마크 86300P2300(전방) 19x4.5cm 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86305R0500__2c405ba4.jpg" alt="">
+      <figcaption>
+        <div class="idx">#286 · S3_unique</div>
+        <div class="code">86305R0500</div>
+        <div class="name">엠블렘 KN 86305R0500 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86310J6000__721127ac.jpg" alt="">
+      <figcaption>
+        <div class="idx">#287 · S3_unique</div>
+        <div class="code">86310J6000</div>
+        <div class="name">오너먼트－KIA (앞쪽) 86310J6000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86310M6600__01e33de9.png" alt="">
+      <figcaption>
+        <div class="idx">#288 · S3_unique</div>
+        <div class="code">86310M6600</div>
+        <div class="name">엠블렘 K3 86310M6600 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__863122K000__3d0d7053.png" alt="">
+      <figcaption>
+        <div class="idx">#289 · S3_unique</div>
+        <div class="code">863122K000</div>
+        <div class="name">엠블램 4U 863122K000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86312F6000__d2b608d2.png" alt="">
+      <figcaption>
+        <div class="idx">#290 · S3_unique</div>
+        <div class="code">86312F6000</div>
+        <div class="name">엠블렘 3.3 86312F6000 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86314J5500__8beca168.jpg" alt="">
+      <figcaption>
+        <div class="idx">#291 · S3_unique</div>
+        <div class="code">86314J5500</div>
+        <div class="name">86314J5500 GT 엠블렘 현대모비스</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__863162JAB0__0d9d8461.jpg" alt="">
+      <figcaption>
+        <div class="idx">#292 · S3_unique</div>
+        <div class="code">863162JAB0</div>
+        <div class="name">863162JAB0 엠블렘-4X 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86316P2100__4cd69ef0.png" alt="">
+      <figcaption>
+        <div class="idx">#293 · S3_unique</div>
+        <div class="code">86316P2100</div>
+        <div class="name">쏘렌토 MQ4 엠블렘-4WD 86316P2100 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__86320CV000__1da38797.jpg" alt="">
+      <figcaption>
+        <div class="idx">#294 · S3_unique</div>
+        <div class="code">86320CV000</div>
+        <div class="name">EV6 신형 기아마크  86300CV000(전면타입1)/86320CV000(전면타입2)/ 86305CV000</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="card_generated">
+      <img loading="lazy" src="../data/sample_images/S3_unique__876103R802ABT__588adf6e.jpg" alt="">
+      <figcaption>
+        <div class="idx">#295 · S3_unique</div>
+        <div class="code">876103R802ABT</div>
+        <div class="name">미러 어셈블리－아웃사이드 리어 뷰 좌측 876103R802ABT(3R801호환) 현대모비스 순정품</div>
+        <div class="tag" style="background:#c2410c">
+          생성카드 · 촬영필요
+        </div>
+        <div class="pred good">✓ 예측 생성카드 · 0.712972</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__88193C5SC0__6b8b780a.jpg" alt="">
+      <figcaption>
+        <div class="idx">#296 · S3_unique</div>
+        <div class="code">88193C5SC0</div>
+        <div class="name">88193C5SC0 스위치 어셈블리 파워 프론트 시트 좌측</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__898304D010CS__412d56cc.jpg" alt="">
+      <figcaption>
+        <div class="idx">#297 · S3_unique</div>
+        <div class="code">898304D010CS</div>
+        <div class="name">898304D010CS  버클 어셈블리-리어 시트 벨트 사이드</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__898908A611AQ__6e43fdbd.jpg" alt="">
+      <figcaption>
+        <div class="idx">#298 · S3_unique</div>
+        <div class="code">898908A611AQ</div>
+        <div class="name">시트벨트 898908A611AQ 현대모비스 순정품</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure>
+    <figure class="card" data-true="real_photo">
+      <img loading="lazy" src="../data/sample_images/S3_unique__96400A9500__a45378f5.jpg" alt="">
+      <figcaption>
+        <div class="idx">#299 · S3_unique</div>
+        <div class="code">96400A9500</div>
+        <div class="name">96400A9500 유니트 어셈블리-스마트 크루즈 컨트롤</div>
+        <div class="tag" style="background:#15803d">
+          실물사진 · 촬영완료
+        </div>
+        <div class="pred good">✓ 예측 실물사진 · 1.000000</div>
+      </figcaption>
+    </figure></div>
+<script>
+  const btns = document.querySelectorAll('button[data-f]');
+  const cards = document.querySelectorAll('.card');
+  btns.forEach(b => b.onclick = () => {
+    btns.forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    const f = b.dataset.f;
+    cards.forEach(c => {
+      const show = f === 'all' ? true
+                 : f === 'wrong' ? c.classList.contains('wrong')
+                 : c.dataset.true === f;
+      c.style.display = show ? '' : 'none';
+    });
+  });
+</script>
+</body></html>

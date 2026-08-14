@@ -1,0 +1,25 @@
+{
+  "model": "google/siglip2-base-patch16-224",
+  "prompts": {
+    "card_generated": [
+      "부품번호와 품명만 글자로 적혀 있는 흰 배경 카드",
+      "a plain white placeholder card showing only a part number and text",
+      "a text-only catalog card with a logo, no photograph of a product"
+    ],
+    "payment_placeholder": [
+      "개인결제라고 크게 적힌 안내 이미지",
+      "an image whose only content is large text meaning personal payment",
+      "a notice card with large Korean letters and no product"
+    ],
+    "category_stock": [
+      "부품 사진 위아래에 대표이미지 안내 문구가 있는 상품 이미지",
+      "a product photo with a category title and a disclaimer caption",
+      "a generic representative photo of a product category with text overlay"
+    ],
+    "real_photo": [
+      "자동차 부품을 직접 찍은 사진",
+      "a photograph of an actual car part or its package",
+      "a real photo of a mechanical component on a plain background"
+    ]
+  }
+}

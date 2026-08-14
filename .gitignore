@@ -1,0 +1,39 @@
+# --- 반출하지 않는 것 ------------------------------------------------------
+# 원본 상품 CSV. 상품코드·판매가·재고수량이 들어 있는 사업 자료다.
+# 저장소에는 열 이름과 집계값만 문서로 남기고 원본은 올리지 않는다.
+data/raw/
+*스마트스토어상품*.csv
+*PartsList*.xls*
+*.env
+credentials*
+api_key*
+
+# 표본 이미지 300장. 자사 상품 이미지이고 용량이 커서 저장소에 넣지 않는다.
+# src/01_sample_and_download.py 를 돌리면 같은 300장이 다시 만들어진다(난수 없음).
+data/sample_images/
+
+# 중간 산출물 중 큰 것
+out/ocr_raw.json
+out/ocr_raw_full.json
+out/ocr_overlay/
+out/contact_sheets/
+data/full_images/
+
+# docs/images/ 는 저장소에 넣는다 (시연 자료 4장, 약 1.3MB).
+# 위 규칙이 docs/ 를 건드리지 않으므로 따로 풀어 줄 것은 없다.
+
+# --- 저장소에 올리는 것 ----------------------------------------------------
+# data/sample_manifest.csv       표본 명세 (이미지 없이 어떤 건을 뽑았는지)
+# data/labels_ground_truth.csv   정답 라벨
+# out/predictions_*.csv          후보별 예측 + 점수
+# out/siglip_raw_scores.csv      라벨별 원시 점수
+# out/evaluation_table.md        채점 결과
+# docs/, src/, README.md
+
+# --- 파이썬 ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/

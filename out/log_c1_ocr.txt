@@ -1,0 +1,45 @@
+﻿python : Downloading detection model, please wait. This may take several minutes depending upon your network connection
+.
+At line:1 char:341
++ ... image-audit; python src\07_candidate_c1_ocr.py --overlay 2>&1 | Tee-O ...
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Downloading det...ork connection.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+C:\Users\kimma\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\ao\nn\quantized\dynamic\modules\rnn.py:1
+62: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions th
+at produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a futur
+e PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered interna
+lly at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\quantized\Quantizer.cpp:116.)
+  w_ih = torch.quantize_per_tensor(
+C:\Users\kimma\AppData\Local\Programs\Python\Python313\Lib\site-packages\torch\utils\data\dataloader.py:759: UserWarnin
+g: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+OCR 대상 300건 (전체 300건)
+  20/300  242초 경과  (12.08초/장)
+  40/300  474초 경과  (11.86초/장)
+  60/300  945초 경과  (15.75초/장)
+  80/300  1345초 경과  (16.81초/장)
+  100/300  1742초 경과  (17.42초/장)
+  120/300  2174초 경과  (18.12초/장)
+  140/300  2596초 경과  (18.55초/장)
+  160/300  2965초 경과  (18.53초/장)
+  180/300  3309초 경과  (18.38초/장)
+  200/300  3600초 경과  (18.00초/장)
+  220/300  3873초 경과  (17.60초/장)
+  240/300  4097초 경과  (17.07초/장)
+  260/300  4393초 경과  (16.89초/장)
+  280/300  4732초 경과  (16.90초/장)
+  300/300  5169초 경과  (17.23초/장)
+원시 OCR -> C:\mywork\quest2-parts-image-audit\out\ocr_raw.json  (0.4 MB)
+분류 300건 0.08초
+예측 300건 -> C:\mywork\quest2-parts-image-audit\out\predictions_C1_ocr.csv
+
+[C1 OCR] 표본 정확도 244/300 = 81.3%
+  S-1 주기준 · S2 안 개인결제/카테고리공용 분리: 83/98 = 84.7%
+  틀린 조합 (정답 -> 예측)
+    실물사진 -> 생성카드  31건
+    카테고리공용 -> 실물사진  16건
+    생성카드 -> 실물사진  9건
+오버레이 60장 -> C:\mywork\quest2-parts-image-audit\out\ocr_overlay

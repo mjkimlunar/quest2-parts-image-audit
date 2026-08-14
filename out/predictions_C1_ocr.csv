@@ -1,0 +1,301 @@
+﻿idx,file,sha1,stratum,label_true,pred,score,margin,evidence
+0,S1_codename__0210000100__d688a2f9.jpg,14f727403f941677,S1_codename,card_generated,card_generated,0.617481,0.617481,'Part No : 02100' conf=0.6175
+1,S1_codename__1140308286K__e130444c.jpg,27b5a2fa0e62e880,S1_codename,card_generated,card_generated,0.773133,0.773133,'Part No: 11403' conf=0.7731
+2,S1_codename__218102P100__ef0db825.jpg,9360b7a001ec2b0e,S1_codename,card_generated,card_generated,0.904553,0.904553,'Part No : 21810 - 2P100' conf=0.9046
+3,S1_codename__21810D9500__21c8493a.jpg,d77032203fa526c1,S1_codename,card_generated,card_generated,0.770031,0.770031,'Part No : 21810 - D9500' conf=0.7700
+4,S1_codename__218302P950__06016897.jpg,53e5cf84fea43292,S1_codename,card_generated,card_generated,0.835267,0.835267,'Part No : 21830' conf=0.8353
+5,S1_codename__21830A8000__6a986d1d.jpg,fae093e6020d796c,S1_codename,card_generated,card_generated,0.617466,0.617466,'Part No : 21830' conf=0.6175
+6,S1_codename__219504R000__32b5ac18.jpg,d2389e867f92675f,S1_codename,card_generated,card_generated,0.641062,0.641062,'Part No : 21950' conf=0.6411
+7,S1_codename__2312403HA0__2be11645.jpg,ea1e4bda6a58327c,S1_codename,card_generated,card_generated,0.842411,0.842411,'Part No: 23124' conf=0.8424
+8,S1_codename__2312439004__91a30180.jpg,5430c656cd3b6dfd,S1_codename,card_generated,card_generated,0.740137,0.740137,'Part No: 23124' conf=0.7401
+9,S1_codename__251002E271__f7321d37.jpg,73f4b50614f82c68,S1_codename,card_generated,card_generated,0.905831,0.905831,'Part No: 25100' conf=0.9058
+10,S1_codename__2510042700__17f70fc2.jpg,0da4cbf4b4cf615a,S1_codename,card_generated,card_generated,0.901855,0.901855,'Part No: 25100' conf=0.9019
+11,S1_codename__252122A112__2b2d6535.jpg,89b58a155d2bb056,S1_codename,card_generated,card_generated,0.922752,0.922752,'Part No : 25212' conf=0.9228
+12,S1_codename__252122MHA0__68c592b4.jpg,d7f8e860c5cebba5,S1_codename,card_generated,card_generated,0.922752,0.922752,'Part No : 25212' conf=0.9228
+13,S1_codename__252802G000__ecf6b93a.jpg,5575c7ac611b4583,S1_codename,card_generated,card_generated,0.731248,0.731248,'Part No: 25280 - 2GO00' conf=0.7312
+14,S1_codename__252812R001__a05cd32a.jpg,925d4dfb02e83579,S1_codename,card_generated,card_generated,0.718277,0.718277,'Part No: 25281' conf=0.7183
+15,S1_codename__252853C100__a1716626.jpg,a72cfd591a9aeb83,S1_codename,card_generated,card_generated,0.477492,0.477492,'Part No: 25285' conf=0.4775
+16,S1_codename__252872C000__78e210eb.jpg,c59e7b5f73c43c26,S1_codename,card_generated,card_generated,0.518149,0.518149,'Part No: 25287' conf=0.5181
+17,S1_codename__2730103200__181de53b.jpg,f05d97873bb21aa6,S1_codename,card_generated,card_generated,0.719301,0.719301,'Part No : 27301' conf=0.7193
+18,S1_codename__284102A300__962ef2b4.jpg,8520a0274fe4e6a9,S1_codename,card_generated,card_generated,0.749645,0.749645,'Part No : 28410' conf=0.7496
+19,S1_codename__3111007650DS__7fd31a2a.jpg,77722cb61b48e523,S1_codename,card_generated,card_generated,0.902271,0.902271,'Part No: 31110 - 07650-DS' conf=0.9023
+20,S1_codename__31110A5900__a41995c2.jpg,432666f25a4d7550,S1_codename,card_generated,card_generated,0.357016,0.357016,'Part No: 31110 - A5900' conf=0.3570
+21,S1_codename__3921004010__e49f8d22.jpg,bb4212ac6fd54891,S1_codename,card_generated,card_generated,0.320872,0.320872,'Part No: 39210 - 04010' conf=0.3209
+22,S1_codename__392102B230__9dd5f7fc.jpg,c2a2d15f48c2c46c,S1_codename,card_generated,card_generated,0.848383,0.848383,'Part No: 39210 - 2B230' conf=0.8484
+23,S1_codename__392102G650__9a3b99ed.jpg,234c744f087171a3,S1_codename,card_generated,card_generated,0.606916,0.606916,'Part No: 39210 - 2G650' conf=0.6069
+24,S1_codename__392103CCB0__63dd70c4.jpg,538c0c31e1befc38,S1_codename,card_generated,card_generated,0.691290,0.691290,'Part No: 39210 - 3CCBO' conf=0.6913
+25,S1_codename__394004A400__7b5ce5d7.jpg,9950eb3607750818,S1_codename,card_generated,card_generated,0.633757,0.633757,'Part No: 39400' conf=0.6338
+26,S1_codename__517122F100__b40e6861.jpg,90acd307d44b5590,S1_codename,card_generated,card_generated,0.495159,0.495159,'Part No: 51712' conf=0.4952
+27,S1_codename__51712B1700__159b95db.jpg,5ad8f91101682471,S1_codename,card_generated,card_generated,0.495159,0.495159,'Part No: 51712' conf=0.4952
+28,S1_codename__529600T100__1e496432.jpg,bcb931784f8248c6,S1_codename,card_generated,card_generated,0.817704,0.817704,'Part No : 52960' conf=0.8177
+29,S1_codename__52960G5120__9e475262.jpg,a15af9b14fe27135,S1_codename,card_generated,card_generated,0.852223,0.852223,'Part No : 52960' conf=0.8522
+30,S1_codename__548304D000__2576837a.jpg,1b6d8435fbe29ed4,S1_codename,card_generated,card_generated,0.522396,0.522396,'Part No: 54830 - 4D000' conf=0.5224
+31,S1_codename__548403T000__20cce8c9.jpg,014c37985d0a17e3,S1_codename,card_generated,card_generated,0.665400,0.665400,'Part No: 54840 - 3TOOO' conf=0.6654
+32,S1_codename__581103J010__c6ca24a1.jpg,8c285df16bcdd070,S1_codename,card_generated,card_generated,0.417863,0.417863,'Part No: 58110 - 3J010' conf=0.4179
+33,S1_codename__58110D4100__2157dc27.jpg,0420949948eb411e,S1_codename,card_generated,card_generated,0.852915,0.852915,'Part No: 58110' conf=0.8529
+34,S1_codename__581302K500__64133e0b.jpg,04ee2dcf88a7bc75,S1_codename,card_generated,card_generated,0.896606,0.896606,'Part No: 58130 - 2K5OO' conf=0.8966
+35,S1_codename__581304D000__bbd5ca05.jpg,e70820baebbb08ba,S1_codename,card_generated,card_generated,0.913013,0.913013,'Part No: 58130 - 4D000' conf=0.9130
+36,S1_codename__58130G8000__c7ca8611.jpg,390312a5581fa847,S1_codename,card_generated,card_generated,0.913456,0.913456,'Part No: 58130 - G8OOO' conf=0.9135
+37,S1_codename__583024HA30__9b184b9c.jpg,b19b4f366ebe0863,S1_codename,card_generated,card_generated,0.616905,0.616905,'Part No : 58302' conf=0.6169
+38,S1_codename__8113039001__cd350079.jpg,222cb0d088af9f85,S1_codename,card_generated,card_generated,0.754495,0.754495,'Part No : 81130 - 39001' conf=0.7545
+39,S1_codename__81130B2000__eca59897.jpg,1bf84159d76a0499,S1_codename,card_generated,card_generated,0.547175,0.547175,'Part No: 81130' conf=0.5472
+40,S1_codename__81130R0000__65386979.jpg,e5a6f0f315cf749e,S1_codename,card_generated,card_generated,0.579405,0.579405,'Part No: 81130 - ROOOO' conf=0.5794
+41,S1_codename__8117007500__ab700c71.jpg,11acec74bf5682ef,S1_codename,card_generated,card_generated,0.570412,0.570412,'Part No : 81170 - 07500' conf=0.5704
+42,S1_codename__811901D100__413be267.jpg,79481faa43dd8bc0,S1_codename,card_generated,card_generated,0.880116,0.880116,'Part No : 81190 - 1D100' conf=0.8801
+43,S1_codename__811904D000__32cf4487.jpg,0f55fd54341d188e,S1_codename,card_generated,card_generated,0.841610,0.841610,'Part No : 81190 - 4D000' conf=0.8416
+44,S1_codename__812102G010__3fed9729.jpg,bbdee34ad8f4d528,S1_codename,card_generated,card_generated,0.688653,0.688653,'Part No : 81210 - 2G010' conf=0.6887
+45,S1_codename__812301Y000__86bbb4df.jpg,cd80a77bd5fe207a,S1_codename,card_generated,card_generated,0.915306,0.915306,'Part No : 81230' conf=0.9153
+46,S1_codename__81230D3000__e7e58eea.jpg,f1c97dd77a815fa5,S1_codename,card_generated,card_generated,0.915306,0.915306,'Part No : 81230' conf=0.9153
+47,S1_codename__813101Y030__0158d066.jpg,82a91306f86c0d9a,S1_codename,card_generated,card_generated,0.808999,0.808999,'Part No : 81310 - 1Y030' conf=0.8090
+48,S1_codename__813103W000__e39eb3a8.jpg,951830bb1dff7d72,S1_codename,card_generated,card_generated,0.700227,0.700227,'Part No : 81310 - 3WOOO' conf=0.7002
+49,S1_codename__813201D020__e3bb257a.jpg,3caa498fa8a5bda8,S1_codename,card_generated,card_generated,0.810543,0.810543,'Part No : 81320' conf=0.8105
+50,S1_codename__813204E020__b57f606e.jpg,25f5b6a53d83d4bb,S1_codename,card_generated,card_generated,0.810543,0.810543,'Part No : 81320' conf=0.8105
+51,S1_codename__81350A3000__ee4b8b61.jpg,5353c97fe7c1958e,S1_codename,card_generated,card_generated,0.704074,0.704074,'Part No : 81350' conf=0.7041
+52,S1_codename__81410A3000__ff7b2d6c.jpg,1acfae2dbaaa151d,S1_codename,card_generated,card_generated,0.677816,0.677816,'Part No : 81410' conf=0.6778
+53,S1_codename__814203E000__57f441da.jpg,ff6a30fe3cc3f679,S1_codename,card_generated,card_generated,0.780212,0.780212,'Part No : 81420' conf=0.7802
+54,S1_codename__81420M6000__064e4707.jpg,006bee7dedcc5c80,S1_codename,card_generated,card_generated,0.802311,0.802311,'Part No : 81420 - M6OOO' conf=0.8023
+55,S1_codename__81590A3001__abc4a27e.jpg,cd7e24f951d53440,S1_codename,card_generated,card_generated,0.819824,0.819824,'Part No : 81590' conf=0.8198
+56,S1_codename__863004E000__4cad0a0a.jpg,8b330cb1794d4ff0,S1_codename,card_generated,card_generated,0.793883,0.793883,'Part No : 86300' conf=0.7939
+57,S1_codename__863154E020__25408410.jpg,ce56c63b07b2a193,S1_codename,card_generated,card_generated,0.658346,0.658346,'Part No : 86315' conf=0.6583
+58,S1_codename__876101F820__5e13fee9.jpg,821a3a0613409515,S1_codename,card_generated,card_generated,0.858540,0.858540,'Part No: 87610 - 1F820' conf=0.8585
+59,S1_codename__876102P060__8d3c19a9.jpg,f29494e54e70eece,S1_codename,card_generated,card_generated,0.629108,0.629108,'Part No: 87610 - 2PO6O' conf=0.6291
+60,S1_codename__87610A3500ABP__7bc284b7.jpg,915ed7dc489ee1ed,S1_codename,card_generated,card_generated,0.627966,0.627966,'Part No: 87610' conf=0.6280
+61,S1_codename__87610C50014SS__82124993.jpg,81f418cbcec42c23,S1_codename,card_generated,card_generated,0.712972,0.712972,'Part No: 87610' conf=0.7130
+62,S1_codename__87610C5490ABP__23b30457.jpg,d54fdb0f547fe494,S1_codename,card_generated,card_generated,0.712972,0.712972,'Part No: 87610' conf=0.7130
+63,S1_codename__87610D9021SWP__20862b89.jpg,a645bab1d3558eac,S1_codename,card_generated,card_generated,0.645997,0.645997,'Part No: 87610' conf=0.6460
+64,S1_codename__87610G5020SWP__1840324b.jpg,cda6923d50f204a8,S1_codename,card_generated,card_generated,0.712972,0.712972,'Part No: 87610' conf=0.7130
+65,S1_codename__87610J6500ABP__d74f4cac.jpg,de18fd562c297d55,S1_codename,card_generated,card_generated,0.647010,0.647010,'Part No: 87610 - J650OABP' conf=0.6470
+66,S1_codename__876131Y1003D__9514cb03.jpg,aabaa9ea52b5b220,S1_codename,card_generated,card_generated,0.676464,0.676464,'Part No: 87613' conf=0.6765
+67,S1_codename__87613D9100A3R__6a37a628.jpg,d14a26d563ede0bb,S1_codename,card_generated,card_generated,0.530206,0.530206,'Part No: 87613' conf=0.5302
+68,S1_codename__8761607203ALM__18a07006.jpg,9fce0dba7c5b7e8d,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+69,S1_codename__876162F050__cb2b3fe4.jpg,1669e0e7ebfedd60,S1_codename,card_generated,card_generated,0.776630,0.776630,'Part No: 87616' conf=0.7766
+70,S1_codename__87616A3010A3D__6ea4e1b7.jpg,beaf928cceb829ac,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+71,S1_codename__87616A3510KCS__fe099172.jpg,c7fccd7c80318675,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+72,S1_codename__87616C5000ABT__5efcb4ca.jpg,3b02c81cf8b07b6c,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+73,S1_codename__87616F6000AGT__f149a826.jpg,f5bd359d7c2ac8b4,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+74,S1_codename__87616L2000AGT__87a5e625.jpg,d301fa6aed310ebb,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+75,S1_codename__87616R00104SS__3d083e42.jpg,806b2fb8076a3256,S1_codename,card_generated,card_generated,0.848029,0.848029,'Part No: 87616' conf=0.8480
+76,S1_codename__876201W020AS__51232413.jpg,2f0ed35b564aff22,S1_codename,card_generated,card_generated,0.471628,0.471628,'Part No: 87620 - 1WO2OAS' conf=0.4716
+77,S1_codename__876203R010__26fb686f.jpg,a2d6af634bcdea0b,S1_codename,card_generated,card_generated,0.921264,0.921264,'Part No: 87620 - 3R010' conf=0.9213
+78,S1_codename__876204E700__81560af8.jpg,4189af25ce93b17b,S1_codename,card_generated,card_generated,0.922947,0.922947,'Part No: 87620 - 4E700' conf=0.9229
+79,S1_codename__87620A9090SWP__9c7b8ff7.jpg,7ee775937ef0bc9b,S1_codename,card_generated,card_generated,0.558850,0.558850,'Part No: 87620' conf=0.5588
+80,S1_codename__87620C5051ABP__38eb17cf.jpg,106950d4908e58ab,S1_codename,card_generated,card_generated,0.535155,0.535155,'Part No: 87620' conf=0.5352
+81,S1_codename__87620D4AF0ABP__1b4dea46.jpg,295ce21447a892ab,S1_codename,card_generated,card_generated,0.535155,0.535155,'Part No: 87620' conf=0.5352
+82,S1_codename__87620G5030B4U__65411a5b.jpg,df11d041beab551d,S1_codename,card_generated,card_generated,0.535155,0.535155,'Part No: 87620' conf=0.5352
+83,S1_codename__87620L2040AGT__751f290d.jpg,b7dcbdbbc88adab8,S1_codename,card_generated,card_generated,0.558850,0.558850,'Part No: 87620' conf=0.5588
+84,S1_codename__87620R0010ABP__492f6746.jpg,0eeef85bbf0f37c9,S1_codename,card_generated,card_generated,0.558850,0.558850,'Part No: 87620' conf=0.5588
+85,S1_codename__87623D9000UD__bc7265d7.jpg,ea25580d31f4e84a,S1_codename,card_generated,card_generated,0.566546,0.566546,'Part No: 87623' conf=0.5665
+86,S1_codename__8762607203L6__7e205850.jpg,56c6337a98ad7af9,S1_codename,card_generated,card_generated,0.632829,0.632829,'Part No: 87626' conf=0.6328
+87,S1_codename__876262T010AB3U__89d39e2c.jpg,b05e09634b3e1d85,S1_codename,card_generated,card_generated,0.714746,0.714746,'Part No: 87626' conf=0.7147
+88,S1_codename__87626A3510ABB__02095772.jpg,fdbf7ca302313cca,S1_codename,card_generated,card_generated,0.627205,0.627205,'Part No: 87626' conf=0.6272
+89,S1_codename__87626C5000ABP__4afb2600.jpg,de7d0fb1bcbfe0bd,S1_codename,card_generated,card_generated,0.627205,0.627205,'Part No: 87626' conf=0.6272
+90,S1_codename__87626F6000C3S__38b960d8.jpg,8246b7f5ec706ccc,S1_codename,card_generated,card_generated,0.627205,0.627205,'Part No: 87626' conf=0.6272
+91,S1_codename__87626L2000KLG__0124a552.jpg,dcf157894cf0410b,S1_codename,card_generated,card_generated,0.513349,0.513349,'Part No: 87626' conf=0.5133
+92,S1_codename__87626R0010ABP__a41ea121.jpg,a3b48c99251c1d0e,S1_codename,card_generated,card_generated,0.627205,0.627205,'Part No: 87626' conf=0.6272
+93,S1_codename__88830A3000GAH__e61514b8.jpg,dc5dc5d5bfff1d65,S1_codename,card_generated,card_generated,0.685578,0.685578,'Part No : 88830' conf=0.6856
+94,S1_codename__888404E100GW__a53c4d8b.jpg,4191d77c3cfd59f7,S1_codename,card_generated,card_generated,0.955688,0.955688,'Part No : 88840' conf=0.9557
+95,S1_codename__912001M010__d05155cf.jpg,77a7cf946be27056,S1_codename,card_generated,card_generated,0.559990,0.559990,'Part No: 91200' conf=0.5600
+96,S1_codename__912012T131__9cbc111e.jpg,8ad01e78489cacbb,S1_codename,card_generated,card_generated,0.408734,0.408734,'Part No: 91201' conf=0.4087
+97,S1_codename__912701F040__c920ae74.jpg,1227d203df671bff,S1_codename,card_generated,card_generated,0.370046,0.370046,'Part No: 91270 - 1F040' conf=0.3700
+98,S1_codename__97128A5000__934a4683.jpg,cb937471f46f832b,S1_codename,card_generated,card_generated,0.757002,0.757002,'Part No : 97128' conf=0.7570
+99,S1_codename__97133D2000__27af1205.jpg,a6be3ba17fec3c70,S1_codename,card_generated,card_generated,0.720744,0.720744,'Part No : 97133' conf=0.7207
+100,S2_shared__1125110306B__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+101,S2_shared__1140506256K__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+102,S2_shared__1864316004N__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+103,S2_shared__1898006715AS__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+104,S2_shared__215102B700__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+105,S2_shared__21810A3000AS__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+106,S2_shared__218303V200__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+107,S2_shared__219303L300__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+108,S2_shared__2244125002__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+109,S2_shared__251002MHA1__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+110,S2_shared__255002E272__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+111,S2_shared__263002M000__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+112,S2_shared__263202A002__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+113,S2_shared__263202U000__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+114,S2_shared__263203C30A__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+115,S2_shared__263203LTA0__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+116,S2_shared__263502S001__b0220f0a.jpg,07ebd50a98299166,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+117,S2_shared__264102B710__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+118,S2_shared__2811308000__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+119,S2_shared__281132H000__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+120,S2_shared__281132S000__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+121,S2_shared__281133W500__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+122,S2_shared__281134D000__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+123,S2_shared__28113A3500__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+124,S2_shared__28113B1000__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+125,S2_shared__28113D3100__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+126,S2_shared__28113G6850__8a7a1504.jpg,6ab8e45cff312fb6,S2_shared,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.158, 읽은 조각 13개)"
+127,S2_shared__281303L300__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+128,S2_shared__2841104050__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+129,S2_shared__319112J000__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+130,S2_shared__3192226910__64f4cf85.jpg,34477fb8ca1e3449,S2_shared,category_stock,category_stock,0.508573,0.508573,'상품의 이해틀 돕기위한 대표 이미지 입니다.' conf=0.5086
+131,S2_shared__319223E10A__64f4cf85.jpg,34477fb8ca1e3449,S2_shared,category_stock,category_stock,0.508573,0.508573,'상품의 이해틀 돕기위한 대표 이미지 입니다.' conf=0.5086
+132,S2_shared__31922H8900__64f4cf85.jpg,34477fb8ca1e3449,S2_shared,category_stock,category_stock,0.508573,0.508573,'상품의 이해틀 돕기위한 대표 이미지 입니다.' conf=0.5086
+133,S2_shared__319701R900__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+134,S2_shared__319702W000__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+135,S2_shared__319704E150__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+136,S2_shared__31970A9000__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+137,S2_shared__31970C5950__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+138,S2_shared__31970F6900__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+139,S2_shared__31970S1900__f69bc60f.jpg,bb8f09ef1543d8d7,S2_shared,category_stock,category_stock,0.643132,0.643132,'제품의 이해틀 돕기위한 대표 이미지입니다.' conf=0.6431
+140,S2_shared__338164A700__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+141,S2_shared__39180__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+142,S2_shared__392102F600__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+143,S2_shared__394002G700__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+144,S2_shared__467112J210WK__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+145,S2_shared__52936B2100__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+146,S2_shared__5295037000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+147,S2_shared__581011DA00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+148,S2_shared__581012JA00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+149,S2_shared__581013LA11__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+150,S2_shared__581013TA10__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+151,S2_shared__581014EA00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+152,S2_shared__58101A3A05__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+153,S2_shared__58101A7A20__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+154,S2_shared__58101B2A00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+155,S2_shared__58101D4A10__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+156,S2_shared__58101E6A10__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+157,S2_shared__58101F6A22__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+158,S2_shared__58101G8A00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+159,S2_shared__58101J6A10__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+160,S2_shared__58101L1A02__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+161,S2_shared__58101R0A00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+162,S2_shared__58302A7B30__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+163,S2_shared__58302C1A00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+164,S2_shared__58302D3A00__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+165,S2_shared__58302D4A75__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+166,S2_shared__58302F6A50__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+167,S2_shared__58302J5A50__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+168,S2_shared__58302P2A30__1e4ab07c.jpg,d2dfe0b9f7501cea,S2_shared,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+169,S2_shared__80100R0600OFB__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+170,S2_shared__81230C1500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+171,S2_shared__81260C1010__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+172,S2_shared__81260F6500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+173,S2_shared__81445A9000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+174,S2_shared__81754C5010WK__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+175,S2_shared__823152P000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+176,S2_shared__826513R030DS__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+177,S2_shared__82651L8200ABP__22e539f2.png,3d88d154e7f37203,S2_shared,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.080, 읽은 조각 1개)"
+178,S2_shared__82652D4020ABP__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+179,S2_shared__826604D030U4__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+180,S2_shared__831913K030__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+181,S2_shared__83855R0500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+182,S2_shared__86300L8000__ad95b3b1.jpg,d2a6243ae56da1d4,S2_shared,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.133, 읽은 조각 12개)"
+183,S2_shared__863202T000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+184,S2_shared__863572T000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+185,S2_shared__865952T500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+186,S2_shared__87610S8220WC9__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+187,S2_shared__87613H8000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+188,S2_shared__87615A9100__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+189,S2_shared__876203R811DS__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+190,S2_shared__87623H8000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+191,S2_shared__87771D4500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+192,S2_shared__88193C5SA1__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+193,S2_shared__88830AA500NNB__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+194,S2_shared__89A38R0510OFB__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+195,S2_shared__934903N000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+196,S2_shared__95420C6500__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+197,S2_shared__971292J000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+198,S2_shared__98351C5600__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+199,S2_shared__988111Y000__18c15634.jpg,51797366bbc563b6,S2_shared,payment_placeholder,payment_placeholder,0.999328,0.999328,'개인결제' conf=0.9993
+200,S3_unique__0110000100__1dff2663.jpg,b6b9863f72f24e6b,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.241, 읽은 조각 8개)"
+201,S3_unique__0210000130__dd4af8fd.jpg,d469700807a2f8a1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.219, 읽은 조각 7개)"
+202,S3_unique__0220000420__22236928.jpg,1702de66aaeeab47,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.230, 읽은 조각 11개)"
+203,S3_unique__043002N100__cd930a34.jpg,e20a6185365d8b40,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.242, 읽은 조각 13개)"
+204,S3_unique__0450000115__ab6df8f2.jpg,e2ee2c6222e4e0c1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.210, 읽은 조각 8개)"
+205,S3_unique__0450000170__ef1edb61.jpg,2ed90d2a413c9eb1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.222, 읽은 조각 8개)"
+206,S3_unique__0510000141__f4dab4c9.jpg,8378cdb52919cd93,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.270, 읽은 조각 10개)"
+207,S3_unique__0510000421__c3b9eb62.jpg,526a0481635ca082,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.372, 읽은 조각 11개)"
+208,S3_unique__0510000481__b950dc55.jpg,d99226a724965f05,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.281, 읽은 조각 12개)"
+209,S3_unique__0520000130__85e63de6.jpg,9ac5f5a1e7d9e2ec,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.315, 읽은 조각 14개)"
+210,S3_unique__0520000630__fa1d74d4.jpg,5db69c2451996dec,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.257, 읽은 조각 14개)"
+211,S3_unique__0530000110__9f8a4e07.jpg,740807543da9e978,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.167, 읽은 조각 8개)"
+212,S3_unique__0710000421__cc0c17e9.jpg,ca16f565957e0878,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.359, 읽은 조각 14개)"
+213,S3_unique__21810A9000__55289859.jpg,9ee3f854d916cf0b,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.023, 읽은 조각 8개)"
+214,S3_unique__2630002503__add96b8e.jpg,07ebd50a98299166,S3_unique,category_stock,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 18개)"
+215,S3_unique__273002S000__2fc84bb6.jpg,99adbe51b2104e11,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.058, 읽은 조각 3개)"
+216,S3_unique__310103L600__e0cd3dc5.jpg,2e0bd9b5ecaf993d,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.007, 읽은 조각 1개)"
+217,S3_unique__314602R000__8352dd04.jpg,71e4bc3db795e4ef,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.407, 읽은 조각 14개)"
+218,S3_unique__37180Q5000__8ac493e5.jpg,ddcf87d1170f6ddc,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.061, 읽은 조각 1개)"
+219,S3_unique__5296007300__e4fbbedb.png,387e03a49fb4ea51,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.021, 읽은 조각 1개)"
+220,S3_unique__529602F000__ee519189.png,3dc639910ac87efe,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.043, 읽은 조각 0개)"
+221,S3_unique__529603E200__fa402de0.jpg,ba3ff4df1526bbe4,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.041, 읽은 조각 1개)"
+222,S3_unique__529603T500__8b222204.png,6239488afb0a05ce,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.039, 읽은 조각 1개)"
+223,S3_unique__52960B2030__5298db0a.png,61e8992ec48edb0e,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.107, 읽은 조각 1개)"
+224,S3_unique__52960H8200__020347ac.png,fec7b1b231a6fe45,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.049, 읽은 조각 1개)"
+225,S3_unique__52960L1200__59ac3505.jpg,62afa38ab95c5ada,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.075, 읽은 조각 13개)"
+226,S3_unique__52960P2470__a3396f88.jpg,1d394c29902dfd65,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.052, 읽은 조각 11개)"
+227,S3_unique__581012JA40__061b5e2a.jpg,d2dfe0b9f7501cea,S3_unique,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+228,S3_unique__581014DC00__426bc5ca.jpg,d2dfe0b9f7501cea,S3_unique,category_stock,category_stock,0.561809,0.561809,'상품의 이해틀 돕기위한 대표이미지 입니다.' conf=0.5618
+229,S3_unique__610284F000__409e4a16.jpg,034d7caf8735dd4d,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+230,S3_unique__812601D000__1ef0e755.jpg,ef424e7886fbfcb2,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.109, 읽은 조각 1개)"
+231,S3_unique__812602G000__297dfb47.jpg,8f3d7f68935f9fb5,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.145, 읽은 조각 0개)"
+232,S3_unique__812602P500__f0aab685.jpg,06f61cdb36986f6f,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.173, 읽은 조각 1개)"
+233,S3_unique__81260A5000__98687dfb.jpg,104d4d761f3da644,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.094, 읽은 조각 0개)"
+234,S3_unique__81260F6010__63e2a83a.jpg,498689ecbf5db514,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.083, 읽은 조각 1개)"
+235,S3_unique__81260M6010__12d37409.jpg,0f94731bfdac367b,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.091, 읽은 조각 1개)"
+236,S3_unique__826113L000WK__bc2c75c8.png,c1215925adfefa09,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.090, 읽은 조각 1개)"
+237,S3_unique__82620G6010ASB__a724f901.png,226881727aa2b958,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.003, 읽은 조각 5개)"
+238,S3_unique__8265007020__de18f6fe.jpg,091cbf4eac70d2d9,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+239,S3_unique__826503C021__97e44e4c.png,1e8894d04b725d60,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+240,S3_unique__826504D0103D__6d7013bc.png,d94a83e4e355b303,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.041, 읽은 조각 0개)"
+241,S3_unique__826511Y020CR__5a1ffe9e.jpg,6e2ee41c3fa5913e,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+242,S3_unique__826512T010ABP__52ef8a64.png,27f3d2a233a500c2,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+243,S3_unique__826513V030AA__1453d19a.jpg,0cb7917bf5a989da,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.095, 읽은 조각 0개)"
+244,S3_unique__82651A7010__8eee0974.png,47892fac8d0af60d,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+245,S3_unique__82651A8000__690d5d7f.png,a1547329b9e00970,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.018, 읽은 조각 1개)"
+246,S3_unique__82651C5700SWP__695e1423.png,f6828c2086ad2051,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.068, 읽은 조각 0개)"
+247,S3_unique__82651F6100ABP__36cfdcc5.png,0c3baaf30b74b79b,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.027, 읽은 조각 1개)"
+248,S3_unique__82651G6520__238cf873.png,3ecdf8dd803101a2,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.114, 읽은 조각 1개)"
+249,S3_unique__82651P6400A2B__fbe9a3b8.png,82287829bd32697a,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.106, 읽은 조각 1개)"
+250,S3_unique__826521M030__1e687a87.jpg,69f1d9c348173044,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.096, 읽은 조각 0개)"
+251,S3_unique__826522J010SWP__e682441e.jpg,55a26504796eac01,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.279, 읽은 조각 13개)"
+252,S3_unique__826522P030__561ce3a6.jpg,7d3427a841ff443a,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.069, 읽은 조각 1개)"
+253,S3_unique__826523L000__b38f6916.jpg,ece0c3bc7454d8f5,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.290, 읽은 조각 9개)"
+254,S3_unique__826523R020ABT__67eaccd3.png,e0a7fafc21c04882,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.089, 읽은 조각 0개)"
+255,S3_unique__82652A3010M9Y__cb86873c.jpg,5a9afdd67f1d5cca,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.213, 읽은 조각 19개)"
+256,S3_unique__82652A70304SS__ddb921c9.png,a88be07265922ae1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.087, 읽은 조각 0개)"
+257,S3_unique__82652A9030__ec1a2d89.jpg,4696601dd8e159a1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.047, 읽은 조각 0개)"
+258,S3_unique__82652D4030SWP__6387e7de.jpg,a47febe398172ff1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.094, 읽은 조각 0개)"
+259,S3_unique__82652F6000ABT__e9154309.jpg,34165bab6ebef6a8,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.342, 읽은 조각 16개)"
+260,S3_unique__82652J5010ABP__217da113.jpg,9eabfc66240d3a5f,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.283, 읽은 조각 12개)"
+261,S3_unique__82652L8000ABP__c507bf1b.jpg,1987ef0da613da20,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.344, 읽은 조각 15개)"
+262,S3_unique__82652Q5050__26449e5e.jpg,b270c36e221aaf3d,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.176, 읽은 조각 21개)"
+263,S3_unique__82653J5000__a6ea9778.jpg,765d19400d1f4a6a,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.287, 읽은 조각 13개)"
+264,S3_unique__826542P000__a0455adc.png,5e75f8cc39203f55,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.000, 읽은 조각 0개)"
+265,S3_unique__82654L2000__d2741f09.jpg,5f39dcec3bca4ecf,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.294, 읽은 조각 28개)"
+266,S3_unique__826552J701__6ad1ed06.png,f703b69b3f38c8db,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.085, 읽은 조각 0개)"
+267,S3_unique__82655P1100__d62b847b.jpg,f8dd8fec4dc38122,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.088, 읽은 조각 0개)"
+268,S3_unique__826611Y010M9Y__57d6608b.jpg,3a7c61ffeaed82e0,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.081, 읽은 조각 1개)"
+269,S3_unique__826613W710__40e970fd.png,d3c4697eb55dbba4,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.074, 읽은 조각 0개)"
+270,S3_unique__82661C5010__00818560.png,c9b5e6ddc7268188,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.124, 읽은 조각 0개)"
+271,S3_unique__82661D9710A3R__2cbbf8b5.png,c2948cfeb1413b10,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.056, 읽은 조각 2개)"
+272,S3_unique__82661M6310SWP__dee7619f.jpg,15247aa66b7586b5,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.078, 읽은 조각 1개)"
+273,S3_unique__826621R060PGU__fb5633ba.jpg,9b43e61547eab2a1,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.344, 읽은 조각 11개)"
+274,S3_unique__826622G010__1e2e79fd.png,5728402ae9a5a52c,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.043, 읽은 조각 2개)"
+275,S3_unique__826622S010__778d0382.jpg,02e293c723533c68,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.273, 읽은 조각 9개)"
+276,S3_unique__82662A3010CA__1dc3d956.png,a2bba11c2f3fece5,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.081, 읽은 조각 1개)"
+277,S3_unique__82662B20101D__5867e809.jpg,3b10c361972f7c37,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.081, 읽은 조각 0개)"
+278,S3_unique__82662F6000ABP__b5eaaacd.png,a019d1b42956f18c,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.080, 읽은 조각 1개)"
+279,S3_unique__82662G8020PG9__827e2ae6.png,6d71ece2df5e12b4,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.071, 읽은 조각 0개)"
+280,S3_unique__82662S9000__e3298038.png,f45b5a74ed5e6ae3,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.082, 읽은 조각 1개)"
+281,S3_unique__82663Q5000__5242d6fa.jpg,be877fbc31d33d1a,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.217, 읽은 조각 18개)"
+282,S3_unique__82664Q5000__7f76fcb1.jpg,fdde7b52e2af058d,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.316, 읽은 조각 19개)"
+283,S3_unique__86300A3500__9d943ea1.jpg,743d2deaf575c80b,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.088, 읽은 조각 13개)"
+284,S3_unique__86300J6600__f39b19e9.jpg,57c79f2ceb02e6a2,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.093, 읽은 조각 9개)"
+285,S3_unique__86300P2300__8a6b4ad3.jpg,8755abb05d0439b0,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.027, 읽은 조각 3개)"
+286,S3_unique__86305R0500__2c405ba4.jpg,d703e30ae5228950,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.110, 읽은 조각 18개)"
+287,S3_unique__86310J6000__721127ac.jpg,a3cd3c72cafd8a89,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.192, 읽은 조각 2개)"
+288,S3_unique__86310M6600__01e33de9.png,ac72b566bc71af6f,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.103, 읽은 조각 2개)"
+289,S3_unique__863122K000__3d0d7053.png,5d2fc652326f7f7a,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.060, 읽은 조각 0개)"
+290,S3_unique__86312F6000__d2b608d2.png,043768217012f650,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.050, 읽은 조각 0개)"
+291,S3_unique__86314J5500__8beca168.jpg,b582904f2451b467,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.102, 읽은 조각 17개)"
+292,S3_unique__863162JAB0__0d9d8461.jpg,29e898aa9f460656,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.091, 읽은 조각 10개)"
+293,S3_unique__86316P2100__4cd69ef0.png,f87ac9df255e62a5,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.109, 읽은 조각 0개)"
+294,S3_unique__86320CV000__1da38797.jpg,ac1ea3d320ac7085,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.056, 읽은 조각 10개)"
+295,S3_unique__876103R802ABT__588adf6e.jpg,c6775af9b2bd8972,S3_unique,card_generated,card_generated,0.712972,0.712972,'Part No: 87610' conf=0.7130
+296,S3_unique__88193C5SC0__6b8b780a.jpg,aa3a8f5086ffe070,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.066, 읽은 조각 1개)"
+297,S3_unique__898304D010CS__412d56cc.jpg,f85cedc29e11145f,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.018, 읽은 조각 1개)"
+298,S3_unique__898908A611AQ__6e43fdbd.jpg,6d5106fac0c146ed,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.030, 읽은 조각 7개)"
+299,S3_unique__96400A9500__a45378f5.jpg,1c2bdf74f8cb8cd0,S3_unique,real_photo,real_photo,1.000000,0.300000,"표시 글자 없음 (가장 높은 표시 0.0000 < 경계 0.3, 글자 점유율 0.031, 읽은 조각 6개)"

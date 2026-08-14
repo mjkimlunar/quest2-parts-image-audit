@@ -1,0 +1,17 @@
+# 로컬 CPU 실행 기준. GPU는 필요 없다.
+# torch 는 CPU 판본을 따로 설치하는 편이 빠르다:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+requests>=2.31          # 01 표본 이미지 내려받기
+pillow>=10.0            # 02 컨택트시트, 07 오버레이
+
+torch>=2.2              # C1/C2 공통 (CPU)
+transformers>=4.45      # C2 SigLIP2
+sentencepiece>=0.2      # C2 토크나이저
+protobuf>=4.25          # C2 토크나이저
+
+easyocr>=1.7            # C1 OCR (ko+en). opencv-python-headless, scipy 등을 함께 끌어온다
+
+# 확인한 판본 (2026-08-12, Windows 11 / Python 3.13.14)
+#   torch 2.13.0+cpu · transformers 5.15.0 · easyocr 1.7.x · opencv 5.0.0
+#   numpy 2.4.4 · pillow 12.2.0

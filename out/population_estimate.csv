@@ -1,0 +1,5 @@
+﻿label,label_ko,estimate,ci95,share,decision
+card_generated,생성카드,3043,10,0.7635,촬영필요
+payment_placeholder,개인결제,202,34,0.0506,제외
+category_stock,카테고리공용,210,38,0.0526,촬영필요
+real_photo,실물사진,531,21,0.1333,촬영완료

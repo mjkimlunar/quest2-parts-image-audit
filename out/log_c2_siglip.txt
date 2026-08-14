@@ -1,0 +1,42 @@
+﻿모델 불러오는 중: google/siglip2-base-patch16-224  (첫 실행이면 가중치를 내려받는다)
+python : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate l
+imits and faster downloads.
+At line:1 char:341
++ ... rts-image-audit; python -u src\08_candidate_c2_siglip.py 2>&1 | Tee-O ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got
+ 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got
+ 49407. This may result in unexpected behavior.
+
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]
+Loading weights:  31%|███▏      | 128/408 [00:00<00:00, 1267.97it/s]
+Loading weights:  73%|███████▎  | 296/408 [00:00<00:00, 1500.37it/s]
+Loading weights: 100%|██████████| 408/408 [00:00<00:00, 1442.63it/s]
+  13.4초
+이미지 300건 · 설명 문장 12개 · CPU
+  40/300  43초  (1.08초/장)
+  80/300  81초  (1.01초/장)
+  120/300  120초  (1.00초/장)
+  160/300  176초  (1.10초/장)
+  200/300  220초  (1.10초/장)
+  240/300  261초  (1.09초/장)
+  280/300  311초  (1.11초/장)
+  300/300  335초  (1.12초/장)
+원시 점수 -> C:\mywork\quest2-parts-image-audit\out\siglip_raw_scores.csv
+예측 300건 -> C:\mywork\quest2-parts-image-audit\out\predictions_C2_siglip.csv
+
+[C2 SigLIP2 (google/siglip2-base-patch16-224)] 표본 정확도 83/300 = 27.7%
+  S-1 주기준 · S2 안 개인결제/카테고리공용 분리: 20/98 = 20.4%
+  틀린 조합 (정답 -> 예측)
+    생성카드 -> 카테고리공용  101건
+    개인결제 -> 카테고리공용  50건
+    실물사진 -> 카테고리공용  34건
+    카테고리공용 -> 실물사진  31건
+    실물사진 -> 생성카드  1건
+
+처리 시간 335초 = 1.12초/장 (CPU)
+전체 3,986건 환산 약 74분
